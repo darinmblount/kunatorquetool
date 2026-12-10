@@ -15,6 +15,9 @@
 (function(){try{var ok=sessionStorage.getItem('ktt_seen')==='1';var ref=document.referrer||'';var same=ref.indexOf(location.host)>-1&&ref.indexOf('//')>-1;if(!ok&&!same){location.replace('index.html');}else{sessionStorage.setItem('ktt_seen','1');}}catch(e){}})();</script>
 
 
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <style>
@@ -1004,7 +1007,7 @@ footer {
     </div>
   
   <!-- shipping note -->
-  <div style="margin-top:1px;background:var(--mid);padding:18px 40px;display:flex;align-items:center;gap:20px;border-left:3px solid var(--orange);">
+  <div style="grid-column:1/-1;margin-top:1px;background:var(--mid);padding:18px 40px;display:flex;align-items:center;gap:20px;border-left:3px solid var(--orange);">
     <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><rect x="1" y="5" width="14" height="10" rx="1.5" stroke="#C1440E" stroke-width="1.5"/><path d="M15 8h2.5l1.5 3v3h-4V8z" stroke="#C1440E" stroke-width="1.5" stroke-linejoin="round"/><circle cx="5" cy="16.5" r="1.5" fill="#C1440E"/><circle cx="16" cy="16.5" r="1.5" fill="#C1440E"/></svg>
     <p style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--muted);line-height:1.5;"><strong style="color:var(--light);">Can't do local?</strong> Shipping to us is also available — send your tools in, we calibrate and ship them back with certificates. <strong style="color:var(--gold);">Contact us to arrange.</strong></p>
   </div>
@@ -1056,14 +1059,14 @@ footer {
         </svg>
       </div>
       <div class="svc-name">Electronic / Digital</div>
-      <div class="svc-desc">Electronic torque wrenches with digital readout. CW and CCW testing. Up to <strong>600 ft-lb</strong>. <strong>Over 600 ft-lb — call for quote.</strong></div>
+      <div class="svc-desc">Electronic torque wrenches with digital readout. CW and CCW testing. Up to <strong>600 ft-lb</strong>.</div>
     </div>
   </div>
 
   <!-- scope note + hand tools -->
   <div style="margin-top:2px;background:var(--mid);padding:20px 32px;border-left:3px solid var(--gold);display:flex;align-items:center;gap:20px;">
     <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#E8940A" stroke-width="1.5"/><line x1="10" y1="7" x2="10" y2="11" stroke="#E8940A" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="14" r="1" fill="#E8940A"/></svg>
-    <p style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--muted);line-height:1.5;"><strong style="color:var(--light);">Scope note:</strong> All torque tools up to 600 ft-lb are within standard pricing. Tools over 600 ft-lb require a custom quote — <strong style="color:var(--gold);">call us before booking</strong>.</p>
+    <p style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--muted);line-height:1.5;"><strong style="color:var(--light);">Scope note:</strong> We calibrate torque tools up to 600 ft-lb. Larger tools are outside our testing range.</p>
   </div>
 
   <!-- hand tools card -->
@@ -1143,7 +1146,6 @@ footer {
             <option value="tw_30|30|torque">Torque Wrench — 0 to 100 ft-lb  ($30)</option>
             <option value="tw_50|50|torque">Torque Wrench — 101 to 250 ft-lb  ($50)</option>
             <option value="tw_75|75|torque">Torque Wrench — 251 to 600 ft-lb  ($75)</option>
-            <option value="tw_call|0|torque|call">Torque Wrench — Over 600 ft-lb  (call for quote)</option>
           </optgroup>
           <optgroup label="── Calipers ──">
             <option value="cal_10|10|hand">Caliper — Under 6"  ($10)</option>
@@ -1182,20 +1184,13 @@ footer {
         <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin-bottom:16px;">// Service Options</div>
 
         <div style="margin-bottom:16px;">
-          <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Distance from Kuna, ID</label>
-          <div id="miles-display" style="font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--gold);line-height:1;margin-bottom:8px;">10 miles</div>
-          <input type="range" id="q-miles" min="0" max="100" step="10" value="10">
+          <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Distance from Kuna, ID (miles, one way)</label>
+          <div id="miles-display" style="font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--gold);line-height:1;margin-bottom:8px;">Within Kuna (free)</div>
+          <input type="range" id="q-miles" min="0" max="100" step="1" value="0">
           <div style="display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:7px;color:var(--muted);margin-top:5px;"><span>0</span><span>25</span><span>50</span><span>75</span><span>100 mi</span></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:1px;color:var(--muted);margin-top:10px;line-height:1.6;">First 5 miles free, then $1 per mile.</div>
         </div>
 
-        <div style="margin-bottom:16px;">
-          <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Rush / After-Hours?</label>
-          <select id="q-rush"
-            style="width:100%;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:16px;padding:13px 16px;appearance:none;-webkit-appearance:none;cursor:pointer;outline:none;">
-            <option value="0">No — standard turnaround</option>
-            <option value="1">Yes — rush service (+50%)</option>
-          </select>
-        </div>
 
         <div>
           <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Preferred Date / Notes</label>
@@ -1278,8 +1273,7 @@ footer {
       return {
         key:   parts[0],
         price: parseInt(parts[1]) || 0,
-        group: parts[2] || 'hand',
-        call:  parts[3] === 'call'
+        group: parts[2] || 'hand'
       };
     }
 
@@ -1288,7 +1282,7 @@ footer {
       for (var i=0; i<sel.options.length; i++) {
         if (sel.options[i].value === val) {
           // Strip the price from label e.g. "Caliper — Under 6"  ($10)" -> "Caliper — Under 6""
-          return sel.options[i].text.replace(/\s+\(\$[\d]+\)\s*$/, '').replace(/\s+\(call for quote\)\s*$/i,'').trim();
+          return sel.options[i].text.replace(/\s+\(\$[\d]+\)\s*$/, '').trim();
         }
       }
       return val;
@@ -1308,7 +1302,7 @@ footer {
           return;
         }
       }
-      cart.push({ key:item.key, label:getLabel(val), price:item.price, qty:qty, call:item.call, group:item.group });
+      cart.push({ key:item.key, label:getLabel(val), price:item.price, qty:qty, group:item.group });
       render();
     }
 
@@ -1324,22 +1318,23 @@ footer {
     }
 
     function calcTotals() {
-      var miles = parseInt(document.getElementById('q-miles').value);
-      var rush  = parseInt(document.getElementById('q-rush').value);
-      var torqueQty=0, subtotal=0, torqueSub=0, hasCall=false;
+      var miles = Math.max(0, parseInt(document.getElementById('q-miles').value) || 0);
+      var torqueQty = 0, subtotal = 0, torqueSub = 0;
       cart.forEach(function(it){
-        if (!it.call) subtotal += it.price * it.qty;
-        if (it.group==='torque') { torqueQty += it.qty; if(!it.call) torqueSub += it.price*it.qty; }
-        if (it.call) hasCall = true;
+        subtotal += it.price * it.qty;
+        if (it.group === 'torque') { torqueQty += it.qty; torqueSub += it.price * it.qty; }
       });
-      var discPct = torqueQty>=25?0.20:torqueQty>=10?0.15:torqueQty>=5?0.10:0;
-      var discount   = torqueSub * discPct;
-      var afterDisc  = subtotal - discount;
-      var rushCharge = rush ? afterDisc*0.5 : 0;
-      var mileage    = miles<=5 ? 0 : (miles-5);
-      var pre        = afterDisc + rushCharge + mileage;
-      var minimum    = 0; // no minimum charge
-      return { subtotal,discount,discPct,torqueQty,afterDisc,rushCharge,mileage,miles,minimum,total:pre+minimum,hasCall,rush };
+      var discPct   = torqueQty>=25 ? 0.20 : torqueQty>=10 ? 0.15 : torqueQty>=5 ? 0.10 : 0;
+      var discount  = torqueSub * discPct;
+      var afterDisc = subtotal - discount;
+      var mileage   = miles <= 5 ? 0 : (miles - 5);   // first 5 miles free, then $1 per mile
+      return { subtotal:subtotal, discount:discount, discPct:discPct, torqueQty:torqueQty,
+               afterDisc:afterDisc, mileage:mileage, miles:miles, total:afterDisc + mileage };
+    }
+
+    function milesText(m) {
+      if (m === 0) return 'Within Kuna (free)';
+      return m + (m === 1 ? ' mile' : ' miles') + (m <= 5 ? ' (free)' : '');
     }
 
     function trow(label,val) {
@@ -1361,11 +1356,11 @@ footer {
 
       var rows='';
       cart.forEach(function(it,i){
-        var lt = it.call ? '&mdash;' : '$'+(it.price*it.qty).toFixed(2);
+        var lt = '$'+(it.price*it.qty).toFixed(2);
         rows+='<div style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--border);">';
         rows+='<div style="flex:1;min-width:0;">';
         rows+='<div style="font-family:Barlow Condensed,sans-serif;font-size:14px;color:var(--light);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">'+it.label+'</div>';
-        rows+='<div style="font-family:IBM Plex Mono,monospace;font-size:8px;color:var(--muted);">'+(it.call?'call for quote':'$'+it.price+' each')+'</div>';
+        rows+='<div style="font-family:IBM Plex Mono,monospace;font-size:8px;color:var(--muted);">'+('$'+it.price+' each')+'</div>';
         rows+='</div>';
         rows+='<input type="number" value="'+it.qty+'" min="1" onchange="KTTcart.setQty('+i+',this.value)" style="width:48px;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:Barlow Condensed,sans-serif;font-size:14px;padding:5px 6px;text-align:center;outline:none;-moz-appearance:textfield;">';
         rows+='<div style="font-family:Bebas Neue,sans-serif;font-size:18px;color:var(--gold);min-width:56px;text-align:right;">'+lt+'</div>';
@@ -1379,17 +1374,14 @@ footer {
 
     function renderTotals() {
       var t = calcTotals();
-      document.getElementById('miles-display').textContent = t.miles===0?'Within Kuna (free)':t.miles+' miles';
+      document.getElementById('miles-display').textContent = milesText(t.miles);
       var lines='';
       lines+=trow('Calibration subtotal','$'+t.subtotal.toFixed(2));
       if (t.discount>0) lines+=trow('Fleet discount ('+(t.discPct*100|0)+'% on torque tools)','−$'+t.discount.toFixed(2));
-      if (t.rushCharge>0) lines+=trow('Rush surcharge (+50%)','+ $'+t.rushCharge.toFixed(2));
       lines+=trow(t.miles<=5?'Mileage — free within 5 mi':'Mileage ('+(t.miles-5)+' mi × $1)',t.mileage===0?'Free':'+ $'+t.mileage.toFixed(2));
-      if (t.hasCall) lines+=trow('Over 600 ft-lb items','Quoted separately');
       document.getElementById('totals-lines').innerHTML=lines;
       document.getElementById('grand-total').textContent='$'+t.total.toFixed(2);
       var note='Estimate only. Final price confirmed at booking.';
-      if (t.hasCall) note+=' Over-600 ft-lb items require a separate quote.';
       document.getElementById('totals-note').textContent=note;
     }
 
@@ -1408,14 +1400,13 @@ footer {
 
       // Build readable quote text
       var lines = [];
-      cart.forEach(function(it){ lines.push(it.qty+'x '+it.label+(it.call?' (call for quote)':' — $'+(it.price*it.qty).toFixed(2))); });
+      cart.forEach(function(it){ lines.push(it.qty+'x '+it.label+' — $'+(it.price*it.qty).toFixed(2)); });
 
       var body = 'Name: ' + name + '\n'
         + (co ? 'Company: ' + co + '\n' : '')
         + 'Phone: ' + (phone || '-') + '\n'
         + 'Email: ' + (email || '-') + '\n'
         + 'Distance from Kuna: ' + (t.miles === 0 ? 'Within Kuna' : t.miles + ' miles') + '\n'
-        + 'Rush: ' + (t.rush ? 'Yes' : 'No') + '\n'
         + (notes ? 'Notes: ' + notes + '\n' : '')
         + '\nITEMS:\n' + lines.join('\n')
         + '\n\nEstimated Total: $' + t.total.toFixed(2)
@@ -1432,7 +1423,6 @@ footer {
         body: JSON.stringify({
           name:name, company:co, phone:phone, email:email,
           distance: t.miles===0?'Within Kuna':t.miles+' miles',
-          rush: t.rush?'Yes':'No',
           notes:notes,
           quote_items: lines.join('; '),
           estimated_total: '$'+t.total.toFixed(2),
@@ -1453,7 +1443,7 @@ footer {
     }
 
     function fallbackMailto(name,co,body){
-      window.location.href='mailto:kuna@kunatorquetool.com'
+      window.location.href='mailto:team@kunatorquetool.com'
         +'?subject='+encodeURIComponent('Quote Request — '+(co||name))
         +'&body='+encodeURIComponent(body);
       document.getElementById('contact-box').style.display='none';
@@ -1468,16 +1458,13 @@ footer {
       var btnAdd  = document.getElementById('btn-add');
       var btnSend = document.getElementById('btn-send');
       var slider  = document.getElementById('q-miles');
-      var rush    = document.getElementById('q-rush');
       if(!btnAdd){ setTimeout(init,50); return; }
       btnAdd.addEventListener('click', addToCart);
       btnSend.addEventListener('click', sendQuote);
       slider.addEventListener('input', function(){
+        document.getElementById('miles-display').textContent = milesText(parseInt(this.value) || 0);
         if(cart.length>0) renderTotals();
-        else document.getElementById('miles-display').textContent=
-          this.value==='0'?'Within Kuna (free)':this.value+' miles';
       });
-      rush.addEventListener('change', function(){ if(cart.length>0) renderTotals(); });
     }
     if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',init); } else { init(); }
   })();
@@ -1492,11 +1479,12 @@ footer {
   <h2 class="section-h2">FAQ</h2>
   <div class="faq-list">
     <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">Do I need to bring my tools anywhere?</span><span class="fq-icon">+</span></div><div class="faq-a">No. We come to your shop, pick up your wrenches, calibrate them, and bring them back. You don't leave, you don't ship anything, and you don't stop working.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">How long does it take?</span><span class="fq-icon">+</span></div><div class="faq-a"><strong>24 hours or less</strong> from pickup to drop-off. Most jobs come back same day. Rush turnaround available (additional charge applies).</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What's the minimum number of tools per visit?</span><span class="fq-icon">+</span></div><div class="faq-a">Our minimum is <strong>4 wrenches at $250</strong>. If you have fewer, contact us — we may be able to combine your pickup with a nearby customer.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">How long does it take?</span><span class="fq-icon">+</span></div><div class="faq-a"><strong>24 hours or less</strong> from pickup to drop-off. Most jobs come back same day.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">Is there a minimum order?</span><span class="fq-icon">+</span></div><div class="faq-a"><strong>No minimum.</strong> One tool or fifty — we'll pick up either way. Pickup and drop-off is free within 5 miles of Kuna, then $1 per mile beyond that.</div></div>
     <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What do I get with each calibration?</span><span class="fq-icon">+</span></div><div class="faq-a">Each tool comes back with a <strong>calibration certificate</strong> showing the test results, reference standard used, next due date, and technician signature. A calibration sticker goes on the tool. Certificates are emailed and available in your Google Drive folder.</div></div>
     <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">Are your calibrations traceable?</span><span class="fq-icon">+</span></div><div class="faq-a">Yes. All calibrations are performed using reference standards <strong>traceable to NIST</strong>. Methodology follows <strong>ASME B107.300</strong>.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What torque range do you cover?</span><span class="fq-icon">+</span></div><div class="faq-a">We calibrate all torque tools <strong>up to 600 ft-lb</strong> at standard rates. Tools <strong>over 600 ft-lb</strong> require a custom quote — call us before booking.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What torque range do you cover?</span><span class="fq-icon">+</span></div><div class="faq-a">We calibrate torque tools <strong>up to 600 ft-lb</strong>. Tools over 600 ft-lb are outside our testing range.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What if my wrench fails calibration?</span><span class="fq-icon">+</span></div><div class="faq-a">We adjust it back into spec where we can, and your certificate shows how it read <strong>as found</strong>. If it needs a repair, we'll tell you what it needs and get your OK first. Some repairs may have to be sent out to a specialist, and we'll let you know before anything leaves our hands.</div></div>
     <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What areas do you serve?</span><span class="fq-icon">+</span></div><div class="faq-a">We serve the <strong>full Treasure Valley</strong> — Kuna, Nampa, Caldwell, Meridian, Boise, Eagle, Star, and surrounding areas. Pickup and drop-off is <strong>free within 5 miles of Kuna</strong>. Beyond 5 miles we charge $1 per mile.</div></div>
     <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">Do you offer fleet contracts or annual programs?</span><span class="fq-icon">+</span></div><div class="faq-a">Yes. Annual service agreements for fleets. <strong>25+ tools qualifies for 20% volume pricing</strong>. Contact us to discuss a contract.</div></div>
   </div>
@@ -1508,7 +1496,7 @@ footer {
     <div>
       <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:5px;color:var(--orange);text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:14px;"><span style="color:var(--muted)">//</span> Consulting</div>
       <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,5vw,68px);letter-spacing:2px;line-height:.95;color:var(--paper);margin-bottom:24px;">Need a Calibration Program?<br><span style="color:var(--gold);">We Build Those Too.</span></h2>
-      <p style="font-family:'Barlow Condensed',sans-serif;font-size:17px;color:var(--muted);line-height:1.65;margin-bottom:32px;">Beyond the wrench service, the background here includes building calibration programs from scratch — internal labs, inventory management, audit preparation, and technician training. Navy veteran. Honor graduate of calibration school. USS Nimitz calibration lab. A decade managing accredited and non-accredited facilities across pharmaceutical, manufacturing, and industrial environments.</p>
+      <p style="font-family:'Barlow Condensed',sans-serif;font-size:17px;color:var(--muted);line-height:1.65;margin-bottom:32px;">Beyond the wrench service, the background here includes building calibration programs from scratch — internal labs, inventory management, audit preparation, and technician training. Navy veteran. NIST traceable standards. A decade managing accredited and non-accredited facilities across pharmaceutical, manufacturing, and industrial environments.</p>
       <a href="about.html#consulting" style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--orange);text-decoration:none;border-bottom:1px solid rgba(193,68,14,0.4);padding-bottom:3px;">Learn About Consulting Services →</a>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);">
@@ -1543,8 +1531,8 @@ footer {
     <div>
       <div class="fc-title">Contact</div>
       <div class="fc-contact">
-        <span>(208) 000-0000</span><br>
-        kuna@kunatorquetool.com<br>
+        <span><a href="tel:+12085096933" style="color:inherit;text-decoration:none;">(208) 509-6933</a></span><br>
+        <a href="mailto:team@kunatorquetool.com" style="color:inherit;text-decoration:none;">team@kunatorquetool.com</a><br>
         kunatorquetool.com<br><br>
         <span>Mon – Fri · 7am – 5pm</span><br>
         Kuna, Idaho 83634
