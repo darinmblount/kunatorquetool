@@ -3,233 +3,1569 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gem State Calibration | Lab Standards. Small Town Service. | Treasure Valley Idaho</title>
-<meta name="description" content="Gem State Calibration: pick-up and drop-off calibration for pipettes, torque, pressure, dimensional, force, mass and electrical instruments. Treasure Valley, Idaho.">
-<meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#4A2A86">
-<meta property="og:title" content="Gem State Calibration | Lab Standards. Small Town Service.">
-<meta property="og:description" content="Gem State Calibration: pick-up and drop-off calibration for pipettes, torque, pressure, dimensional, force, mass and electrical instruments. Treasure Valley, Idaho.">
-<meta property="og:type" content="website">
+<meta name="description" content="Kuna Torque & Tool — We pick up your torque wrenches, calibrate them, and drop them back. 24-hour turnaround. Serving the Treasure Valley, Idaho.">
+<meta name="keywords" content="torque wrench calibration, pickup dropoff calibration, Kuna Idaho, Nampa, Caldwell, Boise, Treasure Valley, ASME B107.300">
+<meta property="og:title" content="Kuna Torque & Tool — Lab Standards. Small Town Service.">
+<meta property="og:description" content="Torque wrench calibration with 24-hour turnaround. We come to you. Serving the Treasure Valley.">
 <meta property="og:url" content="https://kunatorquetool.com/home.html">
-<meta property="og:site_name" content="Gem State Calibration">
 <link rel="canonical" href="https://kunatorquetool.com/home.html">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Kuna Torque & Tool — Lab Standards. Small Town Service. | Treasure Valley Idaho</title>
+<meta name="robots" content="noindex, follow">
 <script>/* PRE-LAUNCH GATE: send first-time visitors to the Coming Soon page. Delete this script and the robots meta above at launch. */
-(function(){try{var ok=sessionStorage.getItem('gsc_seen')==='1';var ref=document.referrer||'';var same=ref.indexOf(location.host)>-1&&ref.indexOf('//')>-1;if(!ok&&!same){location.replace('index.html');}else{sessionStorage.setItem('gsc_seen','1');}}catch(e){}})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+(function(){try{var ok=sessionStorage.getItem('ktt_seen')==='1';var ref=document.referrer||'';var same=ref.indexOf(location.host)>-1&&ref.indexOf('//')>-1;if(!ok&&!same){location.replace('index.html');}else{sessionStorage.setItem('ktt_seen','1');}}catch(e){}})();</script>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --ink:     #0E0C0A;
+  --dark:    #161310;
+  --mid:     #231F1B;
+  --border:  #2E2926;
+  --orange:  #C1440E;
+  --gold:    #E8940A;
+  --paper:   #F2EDE4;
+  --muted:   #6B6358;
+  --light:   #B8B0A4;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: 'Barlow Condensed', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--ink); }
+::-webkit-scrollbar-thumb { background: var(--orange); }
+
+/* ══════════════════════════════════════════
+   NAV
+══════════════════════════════════════════ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 48px; height: 64px;
+  background: rgba(14,12,10,0.95);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+.nav-logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+
+.nav-mark {
+  width: 36px; height: 36px;
+  border: 1.5px solid rgba(255,255,255,0.15);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+.nav-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 17px;
+  letter-spacing: 3px;
+  color: var(--paper);
+  line-height: 1;
+}
+.nav-name span { color: var(--gold); }
+
+.nav-tagline {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 7px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+.nav-links a {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color .2s;
+}
+.nav-links a:hover { color: var(--paper); }
+.nav-cta {
+  background: var(--orange) !important;
+  color: #fff !important;
+  padding: 8px 18px;
+  font-size: 8px !important;
+  letter-spacing: 2px !important;
+}
+.nav-cta:hover { background: var(--gold) !important; }
+
+/* ══════════════════════════════════════════
+   HERO
+══════════════════════════════════════════ */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 120px 48px 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle grid bg */
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 80px 80px;
+  pointer-events: none;
+}
+
+/* orange glow */
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -200px; left: -200px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(193,68,14,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative; z-index: 2;
+  max-width: 1100px;
+}
+
+.hero-eyebrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: var(--orange);
+  text-transform: uppercase;
+  margin-bottom: 28px;
+  display: flex; align-items: center; gap: 16px;
+  animation: fadeUp .5s ease .1s both;
+}
+.hero-eyebrow::before {
+  content: '';
+  display: block; width: 40px; height: 1px;
+  background: var(--orange);
+}
+
+.hero-h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(64px, 9vw, 130px);
+  line-height: .88;
+  letter-spacing: 2px;
+  color: var(--paper);
+  margin-bottom: 0;
+  animation: fadeUp .7s ease .2s both;
+}
+.hero-h1 .accent { color: var(--orange); }
+.hero-h1 .line2 { color: var(--gold); }
+
+.hero-divider {
+  width: 80px; height: 3px;
+  background: var(--orange);
+  margin: 36px 0;
+  animation: fadeUp .6s ease .3s both;
+}
+
+.hero-promise {
+  display: flex;
+  gap: 0;
+  margin-bottom: 52px;
+  animation: fadeUp .6s ease .4s both;
+}
+
+.promise-item {
+  padding: 20px 32px 20px 0;
+  border-right: 1px solid var(--border);
+  margin-right: 32px;
+}
+.promise-item:last-child { border-right: none; margin-right: 0; }
+
+.pi-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 42px;
+  color: var(--orange);
+  line-height: 1;
+}
+.pi-num .unit {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 14px;
+  color: var(--gold);
+  letter-spacing: 1px;
+}
+.pi-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.hero-actions {
+  display: flex; gap: 16px; align-items: center;
+  animation: fadeUp .6s ease .5s both;
+}
+
+.btn-primary {
+  background: var(--orange);
+  color: #fff;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border: none; cursor: pointer;
+  text-decoration: none;
+  transition: background .2s, transform .15s;
+  display: inline-block;
+}
+.btn-primary:hover { background: var(--gold); transform: translateY(-1px); }
+
+.btn-ghost {
+  color: var(--muted);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 3px;
+  transition: color .2s, border-color .2s;
+}
+.btn-ghost:hover { color: var(--paper); border-color: var(--light); }
+
+/* big decorative KT mark */
+.hero-bg-mark {
+  position: absolute;
+  right: -40px; top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  opacity: 0.03;
+  pointer-events: none;
+}
+.hero-bg-mark svg { width: 500px; height: 500px; }
+
+/* ══════════════════════════════════════════
+   HOW IT WORKS
+══════════════════════════════════════════ */
+.how {
+  background: var(--dark);
+  padding: 100px 48px;
+  border-top: 1px solid var(--border);
+}
+
+.section-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 5px;
+  color: var(--orange);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  display: flex; align-items: center; gap: 14px;
+}
+.section-label::before { content: '//'; color: var(--muted); }
+
+.section-h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(44px, 5vw, 72px);
+  letter-spacing: 2px;
+  line-height: .95;
+  color: var(--paper);
+  margin-bottom: 64px;
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border-left: 1px solid var(--border);
+}
+
+.how-step {
+  padding: 40px 36px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  transition: background .2s;
+}
+.how-step:hover { background: var(--mid); }
+
+.hs-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 80px;
+  color: rgba(255,255,255,0.03);
+  line-height: 1;
+  position: absolute;
+  top: 16px; right: 20px;
+  pointer-events: none;
+}
+
+.hs-dot {
+  width: 10px; height: 10px;
+  background: var(--orange);
+  margin-bottom: 24px;
+}
+
+.hs-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 2px;
+  color: var(--paper);
+  margin-bottom: 12px;
+}
+
+.hs-body {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.hs-body strong { color: var(--light); font-weight: 600; }
+
+/* ══════════════════════════════════════════
+   SERVICES
+══════════════════════════════════════════ */
+.services {
+  background: var(--ink);
+  padding: 100px 48px;
+  border-top: 1px solid var(--border);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  margin-top: 0;
+}
+
+.svc-card {
+  background: var(--dark);
+  padding: 48px 40px;
+  position: relative;
+  overflow: hidden;
+  transition: background .2s;
+}
+.svc-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 0; height: 2px;
+  background: var(--orange);
+  transition: width .35s ease;
+}
+.svc-card:hover::after { width: 100%; }
+.svc-card:hover { background: var(--mid); }
+
+.svc-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  margin-bottom: 32px;
+}
+
+.svc-icon { margin-bottom: 24px; }
+
+.svc-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 32px;
+  letter-spacing: 2px;
+  color: var(--paper);
+  margin-bottom: 12px;
+}
+
+.svc-desc {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.svc-desc strong { color: var(--light); font-weight: 600; }
+
+/* ══════════════════════════════════════════
+   CERT BAND
+══════════════════════════════════════════ */
+.cert-band {
+  background: var(--orange);
+  padding: 72px 48px;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 64px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.cert-band::before {
+  content: '';
+  position: absolute;
+  top: -100px; right: -100px;
+  width: 400px; height: 400px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.08);
+  pointer-events: none;
+}
+
+.cb-eyebrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.cb-h {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 64px;
+  color: #fff;
+  line-height: .95;
+  margin-bottom: 20px;
+}
+.cb-body {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.7);
+}
+
+/* cert card */
+.cert-card {
+  background: var(--paper);
+  padding: 28px;
+  position: relative; z-index: 2;
+}
+.cc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 2px solid var(--orange);
+}
+.cc-brand {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 16px;
+  letter-spacing: 2px;
+  color: var(--ink);
+}
+.cc-sub {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 7px;
+  letter-spacing: 1px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.cc-title {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: var(--orange);
+  text-align: right;
+  text-transform: uppercase;
+}
+.cc-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 13px;
+  color: var(--ink);
+  text-align: right;
+  margin-top: 2px;
+}
+.cc-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+  margin-bottom: 18px;
+}
+.ccf-lbl {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 6.5px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+.ccf-val {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--ink);
+  border-bottom: 1px solid #E0D9CF;
+  padding-bottom: 3px;
+}
+.cc-result {
+  background: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+}
+.ccr-lbl {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 7px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.ccr-val {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  color: #7FD98A;
+  letter-spacing: 2px;
+}
+.cc-footer {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 6.5px;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+/* ══════════════════════════════════════════
+   QUOTE BUILDER
+══════════════════════════════════════════ */
+.quote {
+  background: var(--dark);
+  padding: 100px 48px;
+  border-top: 1px solid var(--border);
+}
+
+.quote-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.quote-left {}
+.quote-left p {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-top: 16px;
+}
+
+/* pricing summary in left col */
+.price-ref {
+  margin-top: 40px;
+  border: 1px solid var(--border);
+}
+.pr-header {
+  background: var(--mid);
+  padding: 12px 20px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.pr-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--border);
+}
+.pr-row:last-child { border-bottom: none; }
+.pr-range {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px;
+  color: var(--light);
+}
+.pr-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  color: var(--gold);
+}
+.pr-note {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  color: var(--muted);
+  padding: 10px 20px;
+  line-height: 1.7;
+  border-top: 1px solid var(--border);
+}
+
+/* quote form */
+.quote-form {}
+
+.qf-field { margin-bottom: 20px; }
+.qf-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+.qf-select, .qf-input {
+  width: 100%;
+  background: var(--mid);
+  border: 1px solid var(--border);
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  color: var(--paper);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 16px;
+  padding: 13px 16px;
+  appearance: none; -webkit-appearance: none;
+  cursor: pointer; outline: none;
+  transition: border-color .2s;
+}
+.qf-select:focus, .qf-input:focus { border-color: var(--orange); }
+.qf-input { -moz-appearance: textfield; }
+.qf-input::-webkit-outer-spin-button,
+.qf-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+
+.slider-val {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+input[type=range] {
+  width: 100%; -webkit-appearance: none;
+  background: var(--border); height: 3px;
+  outline: none; border-radius: 2px;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 18px; height: 18px;
+  background: var(--orange); cursor: pointer; border-radius: 50%;
+  transition: background .2s;
+}
+input[type=range]::-webkit-slider-thumb:hover { background: var(--gold); }
+input[type=range]::-moz-range-thumb {
+  width: 18px; height: 18px;
+  background: var(--orange); cursor: pointer;
+  border-radius: 50%; border: none;
+}
+.slider-marks {
+  display: flex; justify-content: space-between;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 7px; color: var(--muted);
+  margin-top: 6px;
+}
+
+/* result box */
+.qr-box {
+  background: var(--ink);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--orange);
+  padding: 28px;
+  margin-top: 8px;
+}
+.qr-head {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 4px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.qr-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+}
+.qrl-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px;
+  color: var(--muted);
+}
+.qrl-val {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--light);
+}
+.qr-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 16px;
+}
+.qrt-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 16px;
+  letter-spacing: 3px;
+  color: var(--paper);
+}
+.qrt-val {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  color: var(--gold);
+  line-height: 1;
+}
+.qr-footnote {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 7.5px;
+  color: var(--muted);
+  margin-top: 12px;
+  line-height: 1.7;
+}
+
+/* ══════════════════════════════════════════
+   FAQ
+══════════════════════════════════════════ */
+.faq {
+  background: var(--ink);
+  padding: 100px 48px;
+  border-top: 1px solid var(--border);
+}
+
+.faq-list { margin-top: 0; }
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+.faq-q {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 0;
+  cursor: pointer;
+  transition: color .2s;
+}
+.faq-q:hover .fq-text { color: var(--paper); }
+.fq-text {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 19px;
+  color: var(--light);
+  letter-spacing: .3px;
+  transition: color .2s;
+}
+.fq-icon {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  color: var(--orange);
+  flex-shrink: 0;
+  transition: transform .2s;
+  line-height: 1;
+}
+.faq-item.open .fq-icon { transform: rotate(45deg); }
+.faq-a {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.7;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .35s ease, padding .35s;
+}
+.faq-a strong { color: var(--light); font-weight: 600; }
+.faq-item.open .faq-a { max-height: 200px; padding-bottom: 24px; }
+
+/* ══════════════════════════════════════════
+   FOOTER
+══════════════════════════════════════════ */
+footer {
+  background: var(--dark);
+  border-top: 1px solid var(--border);
+  padding: 72px 48px 40px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 64px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 28px;
+}
+
+.fb-logo {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 20px;
+}
+.fb-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+  color: var(--paper);
+}
+.fb-name span { color: var(--gold); }
+.fb-body {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 360px;
+}
+
+.fc-title {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--light);
+  margin-bottom: 20px;
+}
+.fc-list { list-style: none; }
+.fc-list li {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  color: var(--muted);
+  margin-bottom: 10px;
+  transition: color .2s;
+  cursor: default;
+}
+.fc-list li:hover { color: var(--paper); }
+
+.fc-contact {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 2.4;
+}
+.fc-contact span { color: var(--light); }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom p {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+/* ══════════════════════════════════════════
+   ANIMATIONS
+══════════════════════════════════════════ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ══════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════ */
+@media (max-width: 960px) {
+  nav { padding: 0 24px; }
+  .nav-links { display: none; }
+  .hero { padding: 100px 24px 80px; }
+  .hero-bg-mark { display: none; }
+  .hero-promise { flex-wrap: wrap; gap: 16px; }
+  .promise-item { border-right: none; padding: 12px 0; margin-right: 0; border-bottom: 1px solid var(--border); width: 100%; }
+  .how { padding: 72px 24px; }
+  .how-grid { grid-template-columns: 1fr 1fr; }
+  .services { padding: 72px 24px; }
+  .services-grid { grid-template-columns: 1fr; }
+  .cert-band { grid-template-columns: 1fr; padding: 60px 24px; }
+  .quote { padding: 72px 24px; }
+  .quote-inner { grid-template-columns: 1fr; gap: 48px; }
+  .faq { padding: 72px 24px; }
+  footer { padding: 60px 24px 32px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (max-width: 600px) { .hero-h1 { font-size: 52px; } }
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav"><div class="wrap"><a class="brand" href="home.html" aria-label="Gem State Calibration — home"><img src="logo-mark.svg" alt="" width="30" height="42"><span><span class="bn" style="display:block">GEM STATE</span><span class="bt" style="display:block">CALIBRATION</span></span></a><nav aria-label="Main"><ul><li><a href="home.html#services">Services</a></li><li><a href="home.html#how">How It Works</a></li><li><a href="articles.html">Articles</a></li><li><a href="about.html">About</a></li><li><a href="home.html#quote" class="cta">Get a Quote</a></li></ul></nav></div></header>
-<main id="main">
-<section class="hero" id="top"><div class="wrap"><div class="grid"><div><div class="eyebrow">Treasure Valley Calibration Service</div><h1>Lab standards.<br><span class="a">Small-town</span><br><span class="g">service.</span></h1><p class="lead">We pick up. We drop off. <strong style="color:var(--ink)">No minimum order.</strong> Traceable calibration for pipettes, torque, pressure, dimensional, force, mass and electrical instruments, for shops, fleets and labs in Kuna, Meridian, Nampa and Boise.</p><div class="actions"><a class="btn primary" href="#quote">Build a Quote</a><a class="btn ghost" href="#how">See How It Works</a></div></div><div class="hero-art"><img class="ghost" src="logo-mark-ghost.svg" alt="" width="314" height="440"><span class="chip-float c1"><i></i>Pipettes</span><span class="chip-float c2"><i></i>Torque</span><span class="chip-float c3"><i></i>Pressure</span><span class="chip-float c4"><i></i>Dimensional</span><span class="chip-float c5"><i></i>Force</span><span class="chip-float c6"><i></i>Mass</span><span class="chip-float c7"><i></i>Electrical</span></div></div></div></section><div class="stats"><div class="wrap"><div class="stat"><div class="n">7</div><div class="l">Disciplines, one lab</div></div><div class="stat"><div class="n">24<small>hr</small></div><div class="l">Turnaround goal</div></div><div class="stat"><div class="n">0</div><div class="l">Shipping required</div></div><div class="stat"><div class="n">SI</div><div class="l">Documented traceability</div></div></div></div><section class="section" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What We Calibrate</div><h2 class="h2">Seven disciplines.<br>One local lab.</h2><p class="lead">Pipettes are our largest line and torque is where it started. The same discipline applies across all seven: test the instrument against a known standard, document how it read, and adjust it if it needs it.</p></div><div class="disc-grid"><a class="disc flag" href="pipette-calibration.html"><span class="badge">Core service</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.8h4"/><path d="M12 2.8v2.4"/><path d="M8.8 5.2h6.4v4.1l-1.3 1.6v6.4L12 21l-1.9-3.7v-6.4L8.8 9.3z"/><path d="M12 12.2v2.2"/></svg></div><h3>Pipettes</h3><p>Gravimetric testing of air-displacement pipettes, referenced to ISO 8655, with as-found and as-left results.</p><ul><li>Single-channel and fixed-volume</li><li>Multichannel pipettes</li><li>Other pipette types: ask</li></ul><span class="more">Learn more →</span></a><a class="disc flag" href="types-of-torque-wrenches.html"><span class="badge">Core service</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7.3l3.1 1.8v3.6L12 14.5l-3.1-1.8V9.1z"/><path d="M4.4 12a7.7 7.7 0 0 1 13-5.5"/><path d="M18 3.6v3.2h-3.2"/><path d="M19.6 12a7.7 7.7 0 0 1-13 5.5"/><path d="M6 20.4v-3.2h3.2"/></svg></div><h3>Torque</h3><p>Click, beam, dial and electronic wrenches, torque screwdrivers and testers, up to 600 ft-lb.</p><ul><li>Click and beam wrenches</li><li>Dial and digital wrenches</li><li>Screwdrivers and torque testers</li></ul><span class="more">Learn more →</span></a><a class="disc" href="pressure-gauge-calibration.html"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12l4.3-4.3"/><circle cx="12" cy="12" r="1.3"/><path d="M12 4.7v1.7M4.7 12h1.7M17.6 12h1.7M7 7l1.2 1.2"/></svg></div><h3>Pressure</h3><p>Gauges and instruments that show what a system is really doing.</p><ul><li>Analog and digital gauges</li><li>Vacuum and compound gauges</li><li>Test and reference gauges</li></ul><span class="more">Learn more →</span></a><a class="disc" href="hand-tool-calibration.html"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="7.6" width="18.8" height="8.8" rx="1.6"/><path d="M6.3 7.6v3.2M9.8 7.6v4.6M13.3 7.6v3.2M16.8 7.6v4.6"/></svg></div><h3>Dimensional</h3><p>The everyday measuring tools a shop relies on, verified against gauge blocks and ring gauges.</p><ul><li>Calipers: dial, digital, vernier</li><li>Outside micrometers</li><li>Indicators, depth and bore gauges</li></ul><span class="more">Learn more →</span></a><a class="disc" href="force-gauge-calibration.html"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12.8" y="6.6" width="8" height="10.8" rx="1.6"/><path d="M2.8 12h8.8"/><path d="M8.2 8.5L11.7 12l-3.5 3.5"/></svg></div><h3>Force</h3><p>Push-pull force gauges and load-cell systems checked against reference force standards.</p><ul><li>Push-pull force gauges</li><li>Dynamometers</li><li>Load cells with indicators</li></ul><span class="more">Learn more →</span></a><a class="disc" href="mass-and-balance-calibration.html"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5.6" r="2.4"/><path d="M8.2 9.6h7.6l2.7 11H5.5z"/><path d="M9.6 15h4.8"/></svg></div><h3>Mass</h3><p>Balances, scales and weights verified against traceable reference weights.</p><ul><li>Analytical and precision balances</li><li>Bench and floor scales</li><li>Check weights and sets</li></ul><span class="more">Learn more →</span></a><a class="disc" href="electrical-multimeter-calibration.html"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.2 2.6L5.2 13.4h6.1l-1 8 8.1-11h-6.2z"/></svg></div><h3>Electrical</h3><p>Handheld multimeters and similar test tools checked against a multifunction calibrator.</p><ul><li>DC and AC voltage</li><li>DC and AC current</li><li>Resistance</li></ul><span class="more">Learn more →</span></a><a class="disc" href="home.html#quote"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></div><h3>And more</h3><p>If it measures something, ask. We'll tell you honestly whether we can calibrate it.</p><ul><li>Odd or one-off instruments</li><li>Whole-shop and lab programs</li><li>Calibration consulting</li></ul><span class="more">Get a quote →</span></a></div><div class="note-bar"><strong>Scope note:</strong> Torque tools up to 600 ft-lb are within standard pricing. Torque over 600 ft-lb, and anything outside the lists above, gets a custom quote, so <a href="mailto:kuna@kunatorquetool.com">ask before booking</a>.</div></div></section><section class="section alt" id="how"><div class="wrap"><div class="section-head"><div class="eyebrow">The Process</div><h2 class="h2">Simple as that.</h2></div><div class="steps"><div class="step"><h3>You tell us</h3><p>Tell us what you have: <strong>what kind of instruments, how many</strong>, what range, and where you are. We give you a price and schedule a pickup.</p></div><div class="step"><h3>We pick up</h3><p>We <strong>come to your shop or lab</strong> and collect your instruments. No shipping, no boxes, no driving across town. Free within 5 miles of Kuna, $1/mile beyond.</p></div><div class="step"><h3>We calibrate</h3><p>Each instrument is tested against <strong>traceable reference standards</strong> using the right method for its type. As-found results are recorded, then we adjust where needed.</p></div><div class="step"><h3>We return</h3><p>Back to you with a <strong>certificate for every instrument</strong>, stickered and ready to work. Our goal is 24 hours or less.</p></div></div><div class="note-bar"><strong>Can't do local?</strong> Shipping to us is also available. Send your instruments in, we calibrate them and ship them back with certificates. <a href="mailto:kuna@kunatorquetool.com">Contact us to arrange it.</a></div></div></section><section class="section dark"><div class="wrap"><div class="cert-grid"><div><div class="eyebrow">Documentation</div><h2 class="h2">Every instrument.<br>Every time.</h2><p>A calibration certificate for each instrument, delivered with it when we bring it back and stored digitally for audit-ready access anytime.</p><ul class="cert-list"><li>As-found and as-left results recorded</li><li>Method, acceptance limits and reference standards listed</li><li>Conditions that affect the result recorded, such as temperature</li><li>An honest statement of our accreditation status</li></ul><p style="margin-top:22px;font-size:16px">Traceable is not the same as accredited, and we explain the difference without spin. <a href="accreditation-explained.html" style="color:#9ADB88">Read how we think about it &rarr;</a></p></div><div class="cert" aria-label="Sample calibration certificate layout"><span class="tag">Sample layout</span><div class="cert-top"><div><div class="cb">GEM STATE CALIBRATION</div><div class="cs">Kuna, Idaho</div></div><div><div class="ct">Calibration<br>Certificate</div><div class="cn">GSC-000000</div></div></div><div class="cert-fields"><div><div class="k">Instrument</div><div class="v">Single-channel pipette</div></div><div><div class="k">Nominal volume</div><div class="v">100 – 1000 µL</div></div><div><div class="k">Serial #</div><div class="v">SN-000000</div></div><div><div class="k">Method</div><div class="v">Gravimetric</div></div><div><div class="k">Cal date</div><div class="v">00/00/0000</div></div><div><div class="k">Next due</div><div class="v">00/00/0000</div></div></div><table class="cert-table"><thead><tr><th>Test vol.</th><th>Mean error</th><th>Limit</th><th>Result</th></tr></thead><tbody><tr><td>100 µL</td><td>+0.0 µL</td><td>± 0.0 µL</td><td>Pass</td></tr><tr><td>500 µL</td><td>+0.0 µL</td><td>± 0.0 µL</td><td>Pass</td></tr><tr><td>1000 µL</td><td>+0.0 µL</td><td>± 0.0 µL</td><td>Pass</td></tr></tbody></table><div class="cert-result"><span class="rl">Overall result</span><span class="rv">PASS ✓</span></div><div class="cert-foot">Illustrative layout only · values shown are placeholders</div></div></div></div></section>
-<section class="section" id="quote"><div class="wrap">
-  <div class="section-head">
-    <div class="eyebrow">Quote Builder</div>
-    <h2 class="h2">Build your quote.</h2>
-    <p class="lead">Add each item you need calibrated and mix any disciplines. When you're done, add your details and send it. We'll contact you when we open.</p>
-  </div>
-  <div class="preview-note"><strong>Preview, not open yet.</strong> We're not taking work at this time. Torque and dimensional prices are planned launch pricing and may change. Pipette, pressure, force, mass and electrical items are quoted individually when we open.</div>
 
-  <div class="quote-grid">
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">
+    <div class="nav-mark">
+      <svg width="22" height="22" viewBox="0 0 100 100" fill="none">
+        <circle cx="50" cy="50" r="46" stroke="rgba(242,237,228,0.3)" stroke-width="3"/>
+        <line x1="50" y1="54" x2="50" y2="16" stroke="#E8940A" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="50,5 45,17 55,17" fill="#E8940A"/>
+        <circle cx="50" cy="54" r="5" stroke="#E8940A" stroke-width="2.5" fill="none"/>
+        <line x1="4" y1="50" x2="16" y2="50" stroke="rgba(242,237,228,0.3)" stroke-width="3" stroke-linecap="square"/>
+        <line x1="50" y1="4" x2="50" y2="16" stroke="rgba(242,237,228,0.3)" stroke-width="3" stroke-linecap="square"/>
+        <line x1="96" y1="50" x2="84" y2="50" stroke="rgba(242,237,228,0.3)" stroke-width="3" stroke-linecap="square"/>
+      </svg>
+    </div>
     <div>
-      <div class="qhead">// Add items</div>
-      <div class="field">
-        <label class="qlabel" for="q-type">Instrument</label>
-        <select id="q-type" class="sel"><optgroup label="Pipettes (gravimetric)"><option value="pip_sc|0|pipette|call">Pipette: single-channel or fixed volume  (quoted at launch)</option><option value="pip_mc|0|pipette|call">Pipette: multichannel  (quoted at launch)</option></optgroup><optgroup label="Torque"><option value="tw_30|30|torque">Torque wrench: 0 to 100 ft-lb  ($30)</option><option value="tw_50|50|torque">Torque wrench: 101 to 250 ft-lb  ($50)</option><option value="tw_75|75|torque">Torque wrench: 251 to 600 ft-lb  ($75)</option><option value="tw_call|0|torque|call">Torque wrench: over 600 ft-lb  (call for quote)</option></optgroup><optgroup label="Pressure"><option value="prs_gauge|0|pressure|call">Pressure or vacuum gauge  (quoted at launch)</option></optgroup><optgroup label="Dimensional"><option value="cal_10|10|dim">Caliper: under 6&quot;  ($10)</option><option value="cal_15|15|dim">Caliper: 6 to 8&quot;  ($15)</option><option value="cal_25|25|dim">Caliper: over 8&quot;  ($25)</option><option value="mic_15|15|dim">Outside micrometer: 0 to 1&quot;  ($15)</option><option value="mic_20|20|dim">Outside micrometer: 1 to 3&quot;  ($20)</option><option value="mic_25|25|dim">Outside micrometer: 3 to 6&quot;  ($25)</option><option value="di_15|15|dim">Dial indicator  ($15)</option><option value="dg_15|15|dim">Depth gauge  ($15)</option><option value="bg_20|20|dim">Bore gauge  ($20)</option></optgroup><optgroup label="Force"><option value="frc_gauge|0|force|call">Push-pull force gauge  (quoted at launch)</option></optgroup><optgroup label="Mass"><option value="mass_bal|0|mass|call">Balance or scale  (quoted at launch)</option><option value="mass_wts|0|mass|call">Weight or weight set  (quoted at launch)</option></optgroup><optgroup label="Electrical"><option value="elec_dmm|0|electrical|call">Handheld multimeter  (quoted at launch)</option></optgroup><optgroup label="Something else"><option value="other|0|other|call">Other instrument (describe in notes)  (quoted at launch)</option></optgroup></select>
+      <div class="nav-name">KUNA <span>TORQUE</span> & TOOL</div>
+      <div class="nav-tagline">Pick Up · Drop Off · 24 Hr Turnaround</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#quote">Get a Quote</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="articles.html">Articles</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#quote" class="nav-cta">Get a Quote</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg-mark">
+    <svg viewBox="0 0 100 100" fill="none">
+      <circle cx="50" cy="50" r="47" stroke="white" stroke-width="2"/>
+      <line x1="3" y1="50" x2="15" y2="50" stroke="white" stroke-width="3" stroke-linecap="square"/>
+      <line x1="11.6" y1="24.6" x2="20.8" y2="33.8" stroke="white" stroke-width="3" stroke-linecap="square"/>
+      <line x1="50" y1="3" x2="50" y2="15" stroke="white" stroke-width="3" stroke-linecap="square"/>
+      <line x1="88.4" y1="24.6" x2="79.2" y2="33.8" stroke="white" stroke-width="3" stroke-linecap="square"/>
+      <line x1="97" y1="50" x2="85" y2="50" stroke="white" stroke-width="3" stroke-linecap="square"/>
+      <line x1="50" y1="54" x2="50" y2="17" stroke="white" stroke-width="3"/>
+      <polygon points="50,5 45,16 55,16" fill="white"/>
+      <circle cx="50" cy="54" r="4" stroke="white" stroke-width="2" fill="none"/>
+      <text x="50" y="82" font-family="serif" font-size="28" fill="white" text-anchor="middle" letter-spacing="4">KT</text>
+    </svg>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Treasure Valley Calibration Service</div>
+
+    <h1 class="hero-h1">
+      Lab Standards.<br>
+      <span class="accent">Small Town</span><br>
+      <span class="line2">Service.</span>
+    </h1>
+
+    <div class="hero-divider"></div>
+
+    <p style="font-family:'Barlow Condensed',sans-serif;font-size:20px;line-height:1.5;color:var(--light);max-width:620px;margin:0 0 28px;">
+      We pick up. We drop off. <strong style="color:var(--gold);">No minimum order.</strong> NIST-traceable calibration for shops and fleets in Kuna, Meridian, Nampa and Boise.
+    </p>
+
+    <div class="hero-promise">
+      <div class="promise-item">
+        <div class="pi-num">24<span class="unit">hr</span></div>
+        <div class="pi-label">Turnaround or less</div>
       </div>
-      <div class="qty-row">
+      <div class="promise-item">
+        <div class="pi-num">NIST</div>
+        <div class="pi-label">Traceable Standards</div>
+      </div>
+      <div class="promise-item">
+        <div class="pi-num">0</div>
+        <div class="pi-label">Shipping Required</div>
+      </div>
+      <div class="promise-item">
+        <div class="pi-num">±4<span class="unit">%</span></div>
+        <div class="pi-label">ASME B107.300 Accuracy</div>
+      </div>
+    </div>
+
+    <div class="hero-actions">
+      <a href="#quote" class="btn-primary">Build a Quote</a>
+      <a href="#how" class="btn-ghost">See How It Works</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="section-label">The Process</div>
+  <h2 class="section-h2">Simple as That.</h2>
+
+  <div class="how-grid">
+    <div class="how-step">
+      <div class="hs-num">01</div>
+      <div class="hs-dot"></div>
+      <div class="hs-title">You Call</div>
+      <div class="hs-body">Tell us what you have — <strong>how many wrenches</strong>, what range, and where you're located. We'll give you a price and schedule a pickup time.</div>
+    </div>
+    <div class="how-step">
+      <div class="hs-num">02</div>
+      <div class="hs-dot"></div>
+      <div class="hs-title">We Pick Up</div>
+      <div class="hs-body">We <strong>come to your shop</strong> and collect your tools. No shipping, no boxes, no driving across town. Free within 5 miles of Kuna. Just $1/mile beyond that.</div>
+    </div>
+    <div class="how-step">
+      <div class="hs-num">03</div>
+      <div class="hs-dot"></div>
+      <div class="hs-title">We Calibrate</div>
+      <div class="hs-body">Every wrench tested against <strong>NIST-traceable reference standards</strong> per ASME B107.300. Adjusted where needed. Documented on a certificate.</div>
+    </div>
+    <div class="how-step">
+      <div class="hs-num">04</div>
+      <div class="hs-dot"></div>
+      <div class="hs-title">We Drop Off</div>
+      <div class="hs-body"><strong>Within 24 hours</strong> — usually less. We return your tools with a calibration certificate for each one. Stickered, certified, ready to work.</div>
+    </div>
+  
+  <!-- shipping note -->
+  <div style="margin-top:1px;background:var(--mid);padding:18px 40px;display:flex;align-items:center;gap:20px;border-left:3px solid var(--orange);">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><rect x="1" y="5" width="14" height="10" rx="1.5" stroke="#C1440E" stroke-width="1.5"/><path d="M15 8h2.5l1.5 3v3h-4V8z" stroke="#C1440E" stroke-width="1.5" stroke-linejoin="round"/><circle cx="5" cy="16.5" r="1.5" fill="#C1440E"/><circle cx="16" cy="16.5" r="1.5" fill="#C1440E"/></svg>
+    <p style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--muted);line-height:1.5;"><strong style="color:var(--light);">Can't do local?</strong> Shipping to us is also available — send your tools in, we calibrate and ship them back with certificates. <strong style="color:var(--gold);">Contact us to arrange.</strong></p>
+  </div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-label">What We Calibrate</div>
+  <h2 class="section-h2">Torque Tools.<br>Up to 600 ft-lb.</h2>
+
+  <div class="services-grid">
+    <div class="svc-card">
+      <div class="svc-num">01 — CLICK TYPE</div>
+      <div class="svc-icon">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+          <rect x="4" y="18" width="32" height="5" rx="2.5" fill="#C1440E" opacity=".8"/>
+          <rect x="17" y="18" width="5" height="16" rx="2.5" fill="#E8940A" opacity=".7"/>
+          <circle cx="20" cy="10" r="6" stroke="#C1440E" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <div class="svc-name">Click Torque Wrenches</div>
+      <div class="svc-desc">All drive sizes. Ranges from inch-pound up to <strong>600 ft-lb</strong>. The most common wrench in fleet and shop environments.</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">02 — DIAL &amp; BEAM</div>
+      <div class="svc-icon">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="14" stroke="#C1440E" stroke-width="2" fill="none" opacity=".8"/>
+          <line x1="20" y1="6" x2="20" y2="12" stroke="#E8940A" stroke-width="2" stroke-linecap="square"/>
+          <line x1="20" y1="28" x2="20" y2="34" stroke="#E8940A" stroke-width="2" stroke-linecap="square" opacity=".4"/>
+          <line x1="6" y1="20" x2="12" y2="20" stroke="#E8940A" stroke-width="2" stroke-linecap="square" opacity=".4"/>
+          <line x1="28" y1="20" x2="34" y2="20" stroke="#E8940A" stroke-width="2" stroke-linecap="square" opacity=".4"/>
+          <line x1="20" y1="20" x2="20" y2="13" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="20" cy="20" r="2.5" fill="#C1440E"/>
+        </svg>
+      </div>
+      <div class="svc-name">Dial &amp; Beam Type</div>
+      <div class="svc-desc">Analog dial and beam-style torque wrenches calibrated to manufacturer specs. Up to <strong>600 ft-lb</strong>.</div>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">03 — ELECTRONIC</div>
+      <div class="svc-icon">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+          <rect x="10" y="8" width="20" height="24" rx="3" stroke="#C1440E" stroke-width="2" fill="none" opacity=".8"/>
+          <line x1="15" y1="15" x2="25" y2="15" stroke="#E8940A" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="15" y1="20" x2="25" y2="20" stroke="#E8940A" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="15" y1="25" x2="20" y2="25" stroke="#E8940A" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+        </svg>
+      </div>
+      <div class="svc-name">Electronic / Digital</div>
+      <div class="svc-desc">Electronic torque wrenches with digital readout. CW and CCW testing. Up to <strong>600 ft-lb</strong>. <strong>Over 600 ft-lb — call for quote.</strong></div>
+    </div>
+  </div>
+
+  <!-- scope note + hand tools -->
+  <div style="margin-top:2px;background:var(--mid);padding:20px 32px;border-left:3px solid var(--gold);display:flex;align-items:center;gap:20px;">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#E8940A" stroke-width="1.5"/><line x1="10" y1="7" x2="10" y2="11" stroke="#E8940A" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="14" r="1" fill="#E8940A"/></svg>
+    <p style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--muted);line-height:1.5;"><strong style="color:var(--light);">Scope note:</strong> All torque tools up to 600 ft-lb are within standard pricing. Tools over 600 ft-lb require a custom quote — <strong style="color:var(--gold);">call us before booking</strong>.</p>
+  </div>
+
+  <!-- hand tools card -->
+  <div style="margin-top:1px;background:var(--dark);padding:48px 40px;border-top:2px solid var(--orange);display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:start;">
+    <div style="font-family:'Bebas Neue',sans-serif;font-size:80px;color:rgba(255,255,255,0.04);line-height:1;pointer-events:none;user-select:none;">+</div>
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:3px;color:var(--orange);text-transform:uppercase;margin-bottom:14px;">Also Available on Request</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:2px;color:var(--paper);margin-bottom:12px;">General Shop Tool Calibration</div>
+      <p style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--muted);line-height:1.65;max-width:640px;margin-bottom:20px;">Most common shop measuring instruments can be calibrated on request. If you have tools that need documentation beyond torque, ask us — chances are we can handle it.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--light);background:var(--mid);padding:6px 14px;border:1px solid var(--border);">Dial Indicators</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--light);background:var(--mid);padding:6px 14px;border:1px solid var(--border);">Calipers</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--light);background:var(--mid);padding:6px 14px;border:1px solid var(--border);">Outside Micrometers</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--light);background:var(--mid);padding:6px 14px;border:1px solid var(--border);">Depth Gauges</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--light);background:var(--mid);padding:6px 14px;border:1px solid var(--border);">Bore Gauges</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--light);background:var(--mid);padding:6px 14px;border:1px solid var(--border);">And More — Just Ask</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERT BAND -->
+<div class="cert-band">
+  <div>
+    <div class="cb-eyebrow">NIST Traceable Documentation</div>
+    <div class="cb-h">Every Tool.<br>Every Time.</div>
+    <p class="cb-body">Calibration certificate issued for each tool — same day, delivered with your wrenches when we drop them back off. Stored digitally in your Google Drive folder for audit-ready access anytime.</p>
+  </div>
+  <div class="cert-card">
+    <div class="cc-top">
+      <div>
+        <div class="cc-brand">KUNA TORQUE & TOOL</div>
+        <div class="cc-sub">Pick Up · Drop Off · 24 Hr Turnaround</div>
+      </div>
+      <div>
+        <div class="cc-title">Calibration<br>Certificate</div>
+        <div class="cc-num">KTT-260507</div>
+      </div>
+    </div>
+    <div class="cc-fields">
+      <div><div class="ccf-lbl">Instrument</div><div class="ccf-val">Torque Wrench</div></div>
+      <div><div class="ccf-lbl">Make / Model</div><div class="ccf-val">Snap-on TECH3FR250</div></div>
+      <div><div class="ccf-lbl">Serial #</div><div class="ccf-val">SN-28441</div></div>
+      <div><div class="ccf-lbl">Range</div><div class="ccf-val">50 – 250 ft·lb</div></div>
+      <div><div class="ccf-lbl">Cal Date</div><div class="ccf-val">05/07/2026</div></div>
+      <div><div class="ccf-lbl">Next Due</div><div class="ccf-val">05/07/2027</div></div>
+      <div><div class="ccf-lbl">Customer</div><div class="ccf-val">Sample Customer</div></div>
+      <div><div class="ccf-lbl">Standard</div><div class="ccf-val">ASME B107.300</div></div>
+    </div>
+    <div class="cc-result">
+      <div class="ccr-lbl">Overall Result</div>
+      <div class="ccr-val">PASS ✓</div>
+    </div>
+    <div class="cc-footer">Kuna Torque & Tool · kunatorquetool.com · Traceable to NIST</div>
+  </div>
+</div>
+
+<!-- QUOTE BUILDER -->
+<section class="quote" id="quote">
+  <div class="section-label">Quote Builder</div>
+  <h2 class="section-h2">Build Your Quote.</h2>
+  <p style="font-family:'Barlow Condensed',sans-serif;font-size:17px;color:var(--muted);line-height:1.6;max-width:560px;margin-bottom:48px;">Add each item you need calibrated. Mix and match tool types. When done, fill in your info and submit — we'll contact you when we open.</p>
+  <div style="max-width:560px;margin:-24px 0 40px;padding:16px 20px;background:rgba(232,148,10,0.07);border:1px solid rgba(232,148,10,0.35);border-left:3px solid var(--gold);font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;line-height:1.8;color:var(--light);text-transform:uppercase;">
+    <strong style="color:var(--gold);">Preview &mdash; not open yet.</strong> We&rsquo;re not taking work at this time. Prices are planned launch pricing and may change. Send your quote and we&rsquo;ll contact you when we open.
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
+
+    <!-- LEFT: Add items + options -->
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin-bottom:16px;">// Add Items</div>
+
+      <div style="margin-bottom:14px;">
+        <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Tool Type</label>
+        <select id="q-type" style="width:100%;background:var(--mid);border:1px solid var(--border);border-bottom:1px solid rgba(255,255,255,0.15);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:16px;padding:13px 16px;appearance:none;-webkit-appearance:none;cursor:pointer;outline:none;">
+          <optgroup label="── Torque Wrenches ──">
+            <option value="tw_30|30|torque">Torque Wrench — 0 to 100 ft-lb  ($30)</option>
+            <option value="tw_50|50|torque">Torque Wrench — 101 to 250 ft-lb  ($50)</option>
+            <option value="tw_75|75|torque">Torque Wrench — 251 to 600 ft-lb  ($75)</option>
+            <option value="tw_call|0|torque|call">Torque Wrench — Over 600 ft-lb  (call for quote)</option>
+          </optgroup>
+          <optgroup label="── Calipers ──">
+            <option value="cal_10|10|hand">Caliper — Under 6"  ($10)</option>
+            <option value="cal_15|15|hand">Caliper — 6 to 8"  ($15)</option>
+            <option value="cal_25|25|hand">Caliper — Over 8"  ($25)</option>
+          </optgroup>
+          <optgroup label="── Micrometers ──">
+            <option value="mic_15|15|hand">Outside Micrometer — 0 to 1"  ($15)</option>
+            <option value="mic_20|20|hand">Outside Micrometer — 1 to 3"  ($20)</option>
+            <option value="mic_25|25|hand">Outside Micrometer — 3 to 6"  ($25)</option>
+          </optgroup>
+          <optgroup label="── Indicators & Gauges ──">
+            <option value="di_15|15|hand">Dial Indicator  ($15)</option>
+            <option value="dg_15|15|hand">Depth Gauge  ($15)</option>
+            <option value="bg_20|20|hand">Bore Gauge  ($20)</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr auto;gap:12px;margin-bottom:28px;align-items:end;">
         <div>
-          <label class="qlabel" for="q-qty">Quantity</label>
-          <input type="number" id="q-qty" class="inp" value="1" min="1" max="999">
+          <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Quantity</label>
+          <input type="number" id="q-qty" value="1" min="1" max="999"
+            style="width:100%;background:var(--mid);border:1px solid var(--border);border-bottom:1px solid rgba(255,255,255,0.15);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:16px;padding:13px 16px;outline:none;-moz-appearance:textfield;"
+            onkeydown="if(event.key==='Enter'){document.getElementById('btn-add').click();}">
         </div>
-        <button id="btn-add" type="button" class="btn primary">+ Add</button>
+        <button id="btn-add"
+          style="background:var(--orange);border:none;color:#fff;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:14px 20px;cursor:pointer;white-space:nowrap;transition:background .2s;"
+          onmouseover="this.style.background='var(--gold)'" onmouseout="this.style.background='var(--orange)'">
+          + Add
+        </button>
       </div>
 
-      <div class="opts">
-        <div class="qhead">// Service options</div>
-        <div class="field">
-          <label class="qlabel" for="q-miles">Distance from Kuna, ID</label>
-          <div class="miles" id="miles-display">10 miles</div>
+      <!-- Service options -->
+      <div style="border-top:1px solid var(--border);padding-top:24px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin-bottom:16px;">// Service Options</div>
+
+        <div style="margin-bottom:16px;">
+          <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Distance from Kuna, ID</label>
+          <div id="miles-display" style="font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--gold);line-height:1;margin-bottom:8px;">10 miles</div>
           <input type="range" id="q-miles" min="0" max="100" step="10" value="10">
-          <div class="marks"><span>0</span><span>25</span><span>50</span><span>75</span><span>100 mi</span></div>
+          <div style="display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:7px;color:var(--muted);margin-top:5px;"><span>0</span><span>25</span><span>50</span><span>75</span><span>100 mi</span></div>
         </div>
-        <div class="field">
-          <label class="qlabel" for="q-rush">Rush / after-hours?</label>
-          <select id="q-rush" class="sel"><option value="0">No, standard turnaround</option><option value="1">Yes, rush service (+50%)</option></select>
+
+        <div style="margin-bottom:16px;">
+          <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Rush / After-Hours?</label>
+          <select id="q-rush"
+            style="width:100%;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:16px;padding:13px 16px;appearance:none;-webkit-appearance:none;cursor:pointer;outline:none;">
+            <option value="0">No — standard turnaround</option>
+            <option value="1">Yes — rush service (+50%)</option>
+          </select>
         </div>
-        <div class="field">
-          <label class="qlabel" for="q-notes">Preferred date / notes</label>
-          <textarea id="q-notes" class="inp" rows="3" placeholder="Preferred pickup date, pipette models, special requirements..."></textarea>
+
+        <div>
+          <label style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px;">Preferred Date / Notes</label>
+          <textarea id="q-notes" rows="3" placeholder="Preferred pickup date, any special requirements..."
+            style="width:100%;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:15px;padding:13px 16px;outline:none;resize:none;"></textarea>
         </div>
       </div>
     </div>
 
+    <!-- RIGHT: Cart + totals + send form -->
     <div>
-      <div class="qhead">// Your quote</div>
-      <div class="cart" id="cart-box"><div class="cart-empty">Add items using the form on the left</div></div>
-      <div class="totals" id="totals-box" style="display:none">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin-bottom:14px;">// Your Quote</div>
+
+      <!-- Cart -->
+      <div id="cart-box" style="background:var(--ink);border:1px solid var(--border);">
+        <div id="cart-empty-msg" style="padding:28px;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--muted);">Add items using the form on the left</div>
+      </div>
+
+      <!-- Totals -->
+      <div id="totals-box" style="display:none;background:var(--ink);border:1px solid var(--border);border-top:none;padding:18px 16px;">
         <div id="totals-lines"></div>
-        <div class="grand"><span class="gl">Estimated total</span><span class="gv" id="grand-total">$0</span></div>
-        <p class="fine" id="totals-note"></p>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;padding-top:14px;border-top:1px solid var(--border);margin-top:4px;">
+          <span style="font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:3px;color:var(--paper);">Estimated Total</span>
+          <span id="grand-total" style="font-family:'Bebas Neue',sans-serif;font-size:44px;color:var(--gold);line-height:1;">$0</span>
+        </div>
+        <div id="totals-note" style="font-family:'IBM Plex Mono',monospace;font-size:7.5px;color:var(--muted);margin-top:8px;line-height:1.7;"></div>
       </div>
 
-      <div id="contact-box" style="display:none;margin-top:22px">
-        <div class="qhead">// Your info</div>
-        <div class="row2 field">
-          <div><label class="mini-label" for="q-name">Name *</label><input id="q-name" class="inp" type="text" placeholder="Your name" autocomplete="name"></div>
-          <div><label class="mini-label" for="q-company">Company</label><input id="q-company" class="inp" type="text" placeholder="Company name" autocomplete="organization"></div>
+      <!-- Contact + submit -->
+      <div id="contact-box" style="display:none;margin-top:14px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin-bottom:12px;">// Your Info</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
+          <div>
+            <label style="font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:2px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:5px;">Name *</label>
+            <input id="q-name" type="text" placeholder="Your name"
+              style="width:100%;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:15px;padding:11px 12px;outline:none;">
+          </div>
+          <div>
+            <label style="font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:2px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:5px;">Company</label>
+            <input id="q-company" type="text" placeholder="Company name"
+              style="width:100%;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:15px;padding:11px 12px;outline:none;">
+          </div>
         </div>
-        <div class="row2 field">
-          <div><label class="mini-label" for="q-phone">Phone *</label><input id="q-phone" class="inp" type="tel" placeholder="(208) 000-0000" autocomplete="tel"></div>
-          <div><label class="mini-label" for="q-email">Email</label><input id="q-email" class="inp" type="email" placeholder="email@company.com" autocomplete="email"></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+          <div>
+            <label style="font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:2px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:5px;">Phone *</label>
+            <input id="q-phone" type="text" placeholder="(208) 000-0000"
+              style="width:100%;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:15px;padding:11px 12px;outline:none;">
+          </div>
+          <div>
+            <label style="font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:2px;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:5px;">Email</label>
+            <input id="q-email" type="text" placeholder="email@company.com"
+              style="width:100%;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:'Barlow Condensed',sans-serif;font-size:15px;padding:11px 12px;outline:none;">
+          </div>
         </div>
-        <button id="btn-send" type="button" class="btn primary" style="width:100%;justify-content:center">Send quote: notify me at launch &rarr;</button>
-        <p class="fine" style="text-align:center">We're not taking work yet. We'll contact you when we open. No charge until service is completed.</p>
+        <button id="btn-send"
+          style="width:100%;background:var(--orange);color:#fff;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:3px;text-transform:uppercase;padding:16px;border:none;cursor:pointer;transition:background .2s;"
+          onmouseover="this.style.background='var(--gold)'" onmouseout="this.style.background='var(--orange)'">
+          Send Quote — Notify Me at Launch →
+        </button>
+        <p style="font-family:'IBM Plex Mono',monospace;font-size:7.5px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.6;">We're not taking work yet — we'll contact you when we open. No charge until service is completed.</p>
       </div>
 
-      <div class="success" id="quote-success">
-        <h3>Quote received &#10003;</h3>
-        <p>Thanks! We're not open yet, but we'll contact you with your quote and next steps as soon as we launch.</p>
+      <!-- Success -->
+      <div id="quote-success" style="display:none;background:var(--mid);border:1px solid rgba(127,217,138,0.3);padding:32px;text-align:center;margin-top:14px;">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:32px;color:#7FD98A;letter-spacing:2px;margin-bottom:8px;">Quote Received ✓</div>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--muted);">Thanks! We're not open yet, but we'll contact you with your quote and next steps as soon as we launch.</p>
       </div>
     </div>
   </div>
-</div></section>
-<script>
-(function(){
-  var cart = [];
-  function $(id){ return document.getElementById(id); }
-  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
-  function parseOption(val){
-    var p = val.split('|');
-    return { key:p[0], price:parseInt(p[1],10)||0, group:p[2]||'dim', call:p[3]==='call' };
-  }
-  function getLabel(val){
-    var sel = $('q-type');
-    for (var i=0;i<sel.options.length;i++){
-      if (sel.options[i].value===val){
-        return sel.options[i].text.replace(/\s+\((\$[\d]+|call for quote|quoted at launch)\)\s*$/i,'').trim();
+  <!-- SELF-CONTAINED SCRIPT — runs immediately after the HTML -->
+  <script>
+  (function(){
+    var cart = [];
+
+    function parseOption(val) {
+      // format: "key|price|group" or "key|0|group|call"
+      var parts = val.split('|');
+      return {
+        key:   parts[0],
+        price: parseInt(parts[1]) || 0,
+        group: parts[2] || 'hand',
+        call:  parts[3] === 'call'
+      };
+    }
+
+    function getLabel(val) {
+      var sel = document.getElementById('q-type');
+      for (var i=0; i<sel.options.length; i++) {
+        if (sel.options[i].value === val) {
+          // Strip the price from label e.g. "Caliper — Under 6"  ($10)" -> "Caliper — Under 6""
+          return sel.options[i].text.replace(/\s+\(\$[\d]+\)\s*$/, '').replace(/\s+\(call for quote\)\s*$/i,'').trim();
+        }
       }
+      return val;
     }
-    return val;
-  }
-  function addToCart(){
-    var qty = Math.max(1, parseInt($('q-qty').value,10)||1);
-    var val = $('q-type').value;
-    var item = parseOption(val);
-    for (var i=0;i<cart.length;i++){
-      if (cart[i].key===item.key){ cart[i].qty += qty; render(); return; }
+
+    function addToCart() {
+      var sel   = document.getElementById('q-type');
+      var qty   = Math.max(1, parseInt(document.getElementById('q-qty').value) || 1);
+      var val   = sel.value;
+      var item  = parseOption(val);
+
+      // Merge if same key exists
+      for (var i=0; i<cart.length; i++) {
+        if (cart[i].key === item.key) {
+          cart[i].qty += qty;
+          render();
+          return;
+        }
+      }
+      cart.push({ key:item.key, label:getLabel(val), price:item.price, qty:qty, call:item.call, group:item.group });
+      render();
     }
-    cart.push({key:item.key,label:getLabel(val),price:item.price,qty:qty,call:item.call,group:item.group});
-    render();
-  }
-  function removeItem(idx){ cart.splice(idx,1); render(); }
-  function setQty(idx,v){ var q=parseInt(v,10); cart[idx].qty = (isNaN(q)||q<1)?1:q; render(); }
 
-  function calcTotals(){
-    var miles = parseInt($('q-miles').value,10);
-    var rush  = parseInt($('q-rush').value,10);
-    var torqueQty=0, subtotal=0, torqueSub=0, hasCall=false;
-    cart.forEach(function(it){
-      if (!it.call) subtotal += it.price*it.qty;
-      if (it.group==='torque'){ torqueQty += it.qty; if(!it.call) torqueSub += it.price*it.qty; }
-      if (it.call) hasCall = true;
-    });
-    var discPct  = torqueQty>=25?0.20:torqueQty>=10?0.15:torqueQty>=5?0.10:0;
-    var discount = torqueSub*discPct;
-    var after    = subtotal-discount;
-    var rushCharge = rush ? after*0.5 : 0;
-    var mileage  = miles<=5 ? 0 : (miles-5);
-    return { subtotal:subtotal, discount:discount, discPct:discPct, torqueQty:torqueQty, afterDisc:after,
-             rushCharge:rushCharge, mileage:mileage, miles:miles, total:after+rushCharge+mileage, hasCall:hasCall, rush:rush };
-  }
-  function trow(l,v){ return '<div class="trow"><span>'+l+'</span><span>'+v+'</span></div>'; }
-
-  function render(){
-    var box=$('cart-box'), tbox=$('totals-box'), cbox=$('contact-box');
-    if (cart.length===0){
-      box.innerHTML='<div class="cart-empty">Add items using the form on the left</div>';
-      tbox.style.display='none'; cbox.style.display='none'; return;
+    function removeItem(idx) {
+      cart.splice(idx,1);
+      render();
     }
-    var rows='';
-    cart.forEach(function(it,i){
-      var lt = it.call ? '&mdash;' : '$'+(it.price*it.qty).toFixed(2);
-      rows += '<div class="cart-row"><div class="nm"><b>'+esc(it.label)+'</b><span>'+(it.call?'quoted separately':'$'+it.price+' each')+'</span></div>'
-           +  '<input type="number" min="1" value="'+it.qty+'" aria-label="Quantity" data-i="'+i+'" class="qty-in">'
-           +  '<div class="lt">'+lt+'</div>'
-           +  '<button type="button" aria-label="Remove item" data-rm="'+i+'">&#10005;</button></div>';
-    });
-    box.innerHTML = rows;
-    tbox.style.display='block'; cbox.style.display='block';
-    renderTotals();
-  }
-  function renderTotals(){
-    var t = calcTotals();
-    $('miles-display').textContent = t.miles===0 ? 'Within Kuna (free)' : t.miles+' miles';
-    var lines = trow('Calibration subtotal','$'+t.subtotal.toFixed(2));
-    if (t.discount>0) lines += trow('Volume discount ('+Math.round(t.discPct*100)+'% on torque tools)','&minus;$'+t.discount.toFixed(2));
-    if (t.rushCharge>0) lines += trow('Rush surcharge (+50%)','+ $'+t.rushCharge.toFixed(2));
-    lines += trow(t.miles<=5?'Mileage: free within 5 mi':'Mileage ('+(t.miles-5)+' mi &times; $1)', t.mileage===0?'Free':'+ $'+t.mileage.toFixed(2));
-    if (t.hasCall) lines += trow('Items quoted separately','Quoted at launch');
-    $('totals-lines').innerHTML = lines;
-    $('grand-total').textContent = '$'+t.total.toFixed(2);
-    var note = 'Estimate only. Final price confirmed at booking.';
-    if (t.hasCall) note += ' Items marked as quoted separately are not included in this total.';
-    $('totals-note').textContent = note;
-  }
 
-  function sendQuote(){
-    var name=($('q-name').value||'').trim(), phone=($('q-phone').value||'').trim(),
-        email=($('q-email').value||'').trim(), co=($('q-company').value||'').trim(),
-        notes=($('q-notes').value||'').trim();
-    if (!name){ alert('Please enter your name.'); return; }
-    if (!phone && !email){ alert('Please enter a phone number or email.'); return; }
-    if (cart.length===0){ alert('Please add at least one item.'); return; }
-    var t = calcTotals(), lines = [];
-    cart.forEach(function(it){ lines.push(it.qty+'x '+it.label+(it.call?' (quoted separately)':' - $'+(it.price*it.qty).toFixed(2))); });
-    var body = 'Name: '+name+'\n'+(co?'Company: '+co+'\n':'')+'Phone: '+(phone||'-')+'\n'+'Email: '+(email||'-')+'\n'
-      + 'Distance from Kuna: '+(t.miles===0?'Within Kuna':t.miles+' miles')+'\n'+'Rush: '+(t.rush?'Yes':'No')+'\n'
-      + (notes?'Notes: '+notes+'\n':'') + '\nITEMS:\n'+lines.join('\n')
-      + '\n\nEstimated Total (priced items only): $'+t.total.toFixed(2)+'\n(Estimate only. Confirmed at booking.)';
-    var btn=$('btn-send'); btn.textContent='Sending...'; btn.disabled=true;
-    fetch('https://formspree.io/f/xnnqeyve', {
-      method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body: JSON.stringify({ name:name, company:co, phone:phone, email:email,
-        distance:t.miles===0?'Within Kuna':t.miles+' miles', rush:t.rush?'Yes':'No', notes:notes,
-        quote_items:lines.join('; '), estimated_total:'$'+t.total.toFixed(2), full_quote:body })
-    }).then(function(r){ return r.json(); }).then(function(d){
-      if (d && (d.ok || d.next)){ done(); } else { fallback(name,co,body); }
-    }).catch(function(){ fallback(name,co,body); });
-  }
-  function done(){ $('contact-box').style.display='none'; $('totals-box').style.display='none'; $('quote-success').style.display='block'; }
-  function fallback(name,co,body){
-    window.location.href='mailto:kuna@kunatorquetool.com?subject='+encodeURIComponent('Quote Request - '+(co||name))+'&body='+encodeURIComponent(body);
-    done();
-  }
+    function setQty(idx, v) {
+      var q = parseInt(v);
+      cart[idx].qty = isNaN(q)||q<1 ? 1 : q;
+      render();
+    }
 
-  function init(){
-    $('btn-add').addEventListener('click', addToCart);
-    $('btn-send').addEventListener('click', sendQuote);
-    $('q-qty').addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); addToCart(); } });
-    $('q-miles').addEventListener('input', function(){
-      if (cart.length>0) renderTotals();
-      else $('miles-display').textContent = this.value==='0' ? 'Within Kuna (free)' : this.value+' miles';
-    });
-    $('q-rush').addEventListener('change', function(){ if(cart.length>0) renderTotals(); });
-    $('cart-box').addEventListener('change', function(e){ if(e.target.className==='qty-in') setQty(parseInt(e.target.getAttribute('data-i'),10), e.target.value); });
-    $('cart-box').addEventListener('click', function(e){ var b=e.target.closest('button[data-rm]'); if(b) removeItem(parseInt(b.getAttribute('data-rm'),10)); });
-  }
-  if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', init); else init();
-})();
+    function calcTotals() {
+      var miles = parseInt(document.getElementById('q-miles').value);
+      var rush  = parseInt(document.getElementById('q-rush').value);
+      var torqueQty=0, subtotal=0, torqueSub=0, hasCall=false;
+      cart.forEach(function(it){
+        if (!it.call) subtotal += it.price * it.qty;
+        if (it.group==='torque') { torqueQty += it.qty; if(!it.call) torqueSub += it.price*it.qty; }
+        if (it.call) hasCall = true;
+      });
+      var discPct = torqueQty>=25?0.20:torqueQty>=10?0.15:torqueQty>=5?0.10:0;
+      var discount   = torqueSub * discPct;
+      var afterDisc  = subtotal - discount;
+      var rushCharge = rush ? afterDisc*0.5 : 0;
+      var mileage    = miles<=5 ? 0 : (miles-5);
+      var pre        = afterDisc + rushCharge + mileage;
+      var minimum    = 0; // no minimum charge
+      return { subtotal,discount,discPct,torqueQty,afterDisc,rushCharge,mileage,miles,minimum,total:pre+minimum,hasCall,rush };
+    }
+
+    function trow(label,val) {
+      return '<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border);">'
+        +'<span style="font-family:Barlow Condensed,sans-serif;font-size:14px;color:var(--muted);">'+label+'</span>'
+        +'<span style="font-family:IBM Plex Mono,monospace;font-size:11px;color:var(--light);">'+val+'</span>'
+        +'</div>';
+    }
+
+    function render() {
+      var box    = document.getElementById('cart-box');
+      var tbox   = document.getElementById('totals-box');
+      var cbox   = document.getElementById('contact-box');
+
+      if (cart.length===0) {
+        box.innerHTML='<div id="cart-empty-msg" style="padding:28px;text-align:center;font-family:IBM Plex Mono,monospace;font-size:9px;letter-spacing:2px;color:var(--muted);">Add items using the form on the left</div>';
+        tbox.style.display='none'; cbox.style.display='none'; return;
+      }
+
+      var rows='';
+      cart.forEach(function(it,i){
+        var lt = it.call ? '&mdash;' : '$'+(it.price*it.qty).toFixed(2);
+        rows+='<div style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--border);">';
+        rows+='<div style="flex:1;min-width:0;">';
+        rows+='<div style="font-family:Barlow Condensed,sans-serif;font-size:14px;color:var(--light);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">'+it.label+'</div>';
+        rows+='<div style="font-family:IBM Plex Mono,monospace;font-size:8px;color:var(--muted);">'+(it.call?'call for quote':'$'+it.price+' each')+'</div>';
+        rows+='</div>';
+        rows+='<input type="number" value="'+it.qty+'" min="1" onchange="KTTcart.setQty('+i+',this.value)" style="width:48px;background:var(--mid);border:1px solid var(--border);color:var(--paper);font-family:Barlow Condensed,sans-serif;font-size:14px;padding:5px 6px;text-align:center;outline:none;-moz-appearance:textfield;">';
+        rows+='<div style="font-family:Bebas Neue,sans-serif;font-size:18px;color:var(--gold);min-width:56px;text-align:right;">'+lt+'</div>';
+        rows+='<button onclick="KTTcart.removeItem('+i+')" style="background:none;border:none;color:var(--muted);font-size:13px;cursor:pointer;padding:4px 6px;line-height:1;">&#10005;</button>';
+        rows+='</div>';
+      });
+      box.innerHTML=rows;
+      tbox.style.display='block'; cbox.style.display='block';
+      renderTotals();
+    }
+
+    function renderTotals() {
+      var t = calcTotals();
+      document.getElementById('miles-display').textContent = t.miles===0?'Within Kuna (free)':t.miles+' miles';
+      var lines='';
+      lines+=trow('Calibration subtotal','$'+t.subtotal.toFixed(2));
+      if (t.discount>0) lines+=trow('Fleet discount ('+(t.discPct*100|0)+'% on torque tools)','−$'+t.discount.toFixed(2));
+      if (t.rushCharge>0) lines+=trow('Rush surcharge (+50%)','+ $'+t.rushCharge.toFixed(2));
+      lines+=trow(t.miles<=5?'Mileage — free within 5 mi':'Mileage ('+(t.miles-5)+' mi × $1)',t.mileage===0?'Free':'+ $'+t.mileage.toFixed(2));
+      if (t.hasCall) lines+=trow('Over 600 ft-lb items','Quoted separately');
+      document.getElementById('totals-lines').innerHTML=lines;
+      document.getElementById('grand-total').textContent='$'+t.total.toFixed(2);
+      var note='Estimate only. Final price confirmed at booking.';
+      if (t.hasCall) note+=' Over-600 ft-lb items require a separate quote.';
+      document.getElementById('totals-note').textContent=note;
+    }
+
+    function sendQuote() {
+      var name  = (document.getElementById('q-name').value||'').trim();
+      var phone = (document.getElementById('q-phone').value||'').trim();
+      var email = (document.getElementById('q-email').value||'').trim();
+      var co    = (document.getElementById('q-company').value||'').trim();
+      var notes = (document.getElementById('q-notes').value||'').trim();
+
+      if (!name)         { alert('Please enter your name.');            return; }
+      if (!phone&&!email){ alert('Please enter a phone number or email.'); return; }
+      if (cart.length===0){ alert('Please add at least one item.');     return; }
+
+      var t = calcTotals();
+
+      // Build readable quote text
+      var lines = [];
+      cart.forEach(function(it){ lines.push(it.qty+'x '+it.label+(it.call?' (call for quote)':' — $'+(it.price*it.qty).toFixed(2))); });
+
+      var body = 'Name: ' + name + '\n'
+        + (co ? 'Company: ' + co + '\n' : '')
+        + 'Phone: ' + (phone || '-') + '\n'
+        + 'Email: ' + (email || '-') + '\n'
+        + 'Distance from Kuna: ' + (t.miles === 0 ? 'Within Kuna' : t.miles + ' miles') + '\n'
+        + 'Rush: ' + (t.rush ? 'Yes' : 'No') + '\n'
+        + (notes ? 'Notes: ' + notes + '\n' : '')
+        + '\nITEMS:\n' + lines.join('\n')
+        + '\n\nEstimated Total: $' + t.total.toFixed(2)
+        + '\n(Estimate only. Confirmed at booking.)';
+
+      // Submit to Formspree
+      var btn = document.getElementById('btn-send');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+
+      fetch('https://formspree.io/f/xnnqeyve', {
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body: JSON.stringify({
+          name:name, company:co, phone:phone, email:email,
+          distance: t.miles===0?'Within Kuna':t.miles+' miles',
+          rush: t.rush?'Yes':'No',
+          notes:notes,
+          quote_items: lines.join('; '),
+          estimated_total: '$'+t.total.toFixed(2),
+          full_quote: body
+        })
+      })
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        if (data.ok || data.next) {
+          document.getElementById('contact-box').style.display='none';
+          document.getElementById('totals-box').style.display='none';
+          document.getElementById('quote-success').style.display='block';
+        } else {
+          fallbackMailto(name,co,body);
+        }
+      })
+      .catch(function(){ fallbackMailto(name,co,body); });
+    }
+
+    function fallbackMailto(name,co,body){
+      window.location.href='mailto:kuna@kunatorquetool.com'
+        +'?subject='+encodeURIComponent('Quote Request — '+(co||name))
+        +'&body='+encodeURIComponent(body);
+      document.getElementById('contact-box').style.display='none';
+      document.getElementById('quote-success').style.display='block';
+    }
+
+    // Expose for inline onchange handlers
+    window.KTTcart = { removeItem:removeItem, setQty:setQty };
+
+    // Wire up buttons safely after DOM ready
+    function init(){
+      var btnAdd  = document.getElementById('btn-add');
+      var btnSend = document.getElementById('btn-send');
+      var slider  = document.getElementById('q-miles');
+      var rush    = document.getElementById('q-rush');
+      if(!btnAdd){ setTimeout(init,50); return; }
+      btnAdd.addEventListener('click', addToCart);
+      btnSend.addEventListener('click', sendQuote);
+      slider.addEventListener('input', function(){
+        if(cart.length>0) renderTotals();
+        else document.getElementById('miles-display').textContent=
+          this.value==='0'?'Within Kuna (free)':this.value+' miles';
+      });
+      rush.addEventListener('change', function(){ if(cart.length>0) renderTotals(); });
+    }
+    if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',init); } else { init(); }
+  })();
+  </script>
+
+</section>
+
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="section-label">Common Questions</div>
+  <h2 class="section-h2">FAQ</h2>
+  <div class="faq-list">
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">Do I need to bring my tools anywhere?</span><span class="fq-icon">+</span></div><div class="faq-a">No. We come to your shop, pick up your wrenches, calibrate them, and bring them back. You don't leave, you don't ship anything, and you don't stop working.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">How long does it take?</span><span class="fq-icon">+</span></div><div class="faq-a"><strong>24 hours or less</strong> from pickup to drop-off. Most jobs come back same day. Rush turnaround available (additional charge applies).</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What's the minimum number of tools per visit?</span><span class="fq-icon">+</span></div><div class="faq-a">Our minimum is <strong>4 wrenches at $250</strong>. If you have fewer, contact us — we may be able to combine your pickup with a nearby customer.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What do I get with each calibration?</span><span class="fq-icon">+</span></div><div class="faq-a">Each tool comes back with a <strong>calibration certificate</strong> showing the test results, reference standard used, next due date, and technician signature. A calibration sticker goes on the tool. Certificates are emailed and available in your Google Drive folder.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">Are your calibrations traceable?</span><span class="fq-icon">+</span></div><div class="faq-a">Yes. All calibrations are performed using reference standards <strong>traceable to NIST</strong>. Methodology follows <strong>ASME B107.300</strong>.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What torque range do you cover?</span><span class="fq-icon">+</span></div><div class="faq-a">We calibrate all torque tools <strong>up to 600 ft-lb</strong> at standard rates. Tools <strong>over 600 ft-lb</strong> require a custom quote — call us before booking.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">What areas do you serve?</span><span class="fq-icon">+</span></div><div class="faq-a">We serve the <strong>full Treasure Valley</strong> — Kuna, Nampa, Caldwell, Meridian, Boise, Eagle, Star, and surrounding areas. Pickup and drop-off is <strong>free within 5 miles of Kuna</strong>. Beyond 5 miles we charge $1 per mile.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span class="fq-text">Do you offer fleet contracts or annual programs?</span><span class="fq-icon">+</span></div><div class="faq-a">Yes. Annual service agreements for fleets. <strong>25+ tools qualifies for 20% volume pricing</strong>. Contact us to discuss a contract.</div></div>
+  </div>
+</section>
+
+<!-- CONSULTING -->
+<section style="padding:100px 48px;background:var(--dark);border-top:1px solid var(--border);">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:5px;color:var(--orange);text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:14px;"><span style="color:var(--muted)">//</span> Consulting</div>
+      <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,5vw,68px);letter-spacing:2px;line-height:.95;color:var(--paper);margin-bottom:24px;">Need a Calibration Program?<br><span style="color:var(--gold);">We Build Those Too.</span></h2>
+      <p style="font-family:'Barlow Condensed',sans-serif;font-size:17px;color:var(--muted);line-height:1.65;margin-bottom:32px;">Beyond the wrench service, the background here includes building calibration programs from scratch — internal labs, inventory management, audit preparation, and technician training. Navy veteran. Honor graduate of calibration school. USS Nimitz calibration lab. A decade managing accredited and non-accredited facilities across pharmaceutical, manufacturing, and industrial environments.</p>
+      <a href="about.html#consulting" style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--orange);text-decoration:none;border-bottom:1px solid rgba(193,68,14,0.4);padding-bottom:3px;">Learn About Consulting Services →</a>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);">
+      <div style="background:var(--mid);padding:24px 20px;"><div style="font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:2px;color:var(--orange);text-transform:uppercase;margin-bottom:8px;">Program Setup</div><div style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--light);line-height:1.5;">Internal calibration labs built from the ground up — procedures, records, recall systems.</div></div>
+      <div style="background:var(--mid);padding:24px 20px;"><div style="font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:2px;color:var(--orange);text-transform:uppercase;margin-bottom:8px;">Audit Prep</div><div style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--light);line-height:1.5;">ISO 9001, ISO 17025, FDA, cGMP audit preparation and documentation remediation.</div></div>
+      <div style="background:var(--mid);padding:24px 20px;"><div style="font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:2px;color:var(--orange);text-transform:uppercase;margin-bottom:8px;">Inventory Mgmt</div><div style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--light);line-height:1.5;">Instrument tracking, recall scheduling, and calibration status visibility.</div></div>
+      <div style="background:var(--mid);padding:24px 20px;"><div style="font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:2px;color:var(--orange);text-transform:uppercase;margin-bottom:8px;">Training</div><div style="font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--light);line-height:1.5;">Technician training on calibration principles, procedures, documentation, and uncertainty.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="fb-logo">
+        <svg width="30" height="30" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="46" stroke="rgba(242,237,228,0.2)" stroke-width="3"/><line x1="4" y1="50" x2="16" y2="50" stroke="rgba(242,237,228,0.2)" stroke-width="3" stroke-linecap="square"/><line x1="50" y1="4" x2="50" y2="16" stroke="rgba(242,237,228,0.2)" stroke-width="3" stroke-linecap="square"/><line x1="96" y1="50" x2="84" y2="50" stroke="rgba(242,237,228,0.2)" stroke-width="3" stroke-linecap="square"/><line x1="50" y1="54" x2="50" y2="17" stroke="#E8940A" stroke-width="3.5" stroke-linecap="round"/><polygon points="50,5 45,17 55,17" fill="#E8940A"/><circle cx="50" cy="54" r="5" stroke="#E8940A" stroke-width="2.5" fill="none"/></svg>
+        <div class="fb-name">KUNA <span>TORQUE</span> & TOOL</div>
+      </div>
+      <p class="fb-body">We pick up your torque wrenches, calibrate them to NIST-traceable standards, and drop them back off within 24 hours. Serving shops, fleets, and facilities across the Treasure Valley.</p>
+    </div>
+    <div>
+      <div class="fc-title">Services</div>
+      <ul class="fc-list">
+        <li>Torque Wrench Calibration</li>
+        <li>Hand Tool Calibration</li>
+        <li>Pick Up &amp; Drop Off</li>
+        <li>Fleet Programs</li>
+        <li>Calibration Consulting</li>
+      </ul>
+    </div>
+    <div>
+      <div class="fc-title">Contact</div>
+      <div class="fc-contact">
+        <span>(208) 000-0000</span><br>
+        kuna@kunatorquetool.com<br>
+        kunatorquetool.com<br><br>
+        <span>Mon – Fri · 7am – 5pm</span><br>
+        Kuna, Idaho 83634
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Kuna Torque & Tool — All rights reserved</p>
+    <p>NIST Traceable · ASME B107.300 Referenced</p>
+  </div>
+</footer>
+
+<script>
+function toggleFaq(el) {
+  var item = el.parentElement;
+  var wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+  if (!wasOpen) item.classList.add('open');
+}
 </script>
-<section class="section alt" id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">Common Questions</div><h2 class="h2">FAQ</h2></div><div class="faq"><details><summary>Do I need to bring my instruments anywhere?</summary><div class="a">No. We come to your shop or lab, collect your instruments, calibrate them and bring them back. You don't ship anything and you don't stop working.</div></details><details><summary>What can you calibrate?</summary><div class="a">Seven disciplines: <strong>pipettes (gravimetric)</strong>, <strong>torque</strong>, <strong>pressure</strong>, <strong>dimensional</strong>, <strong>force</strong>, <strong>mass</strong> and <strong>electrical</strong> (handheld multimeters and similar test tools). If your instrument isn't on the list, ask. We'll tell you honestly whether we can do it.</div></details><details><summary>How are pipettes calibrated?</summary><div class="a">Gravimetrically, following the approach of ISO 8655-6. We dispense purified water onto an analytical balance, convert the mass to volume with a correction for temperature and air pressure, and repeat the test at several volumes. You get as-found and as-left results against the limits for your pipette. When a pipette can be adjusted we adjust it, and when it needs service we tell you.</div></details><details><summary>How long does it take?</summary><div class="a"><strong>Our goal is 24 hours or less</strong> from pickup to drop-off for most work, and many jobs come back the same day. Larger batches, multichannel pipettes or several disciplines at once can take longer, and we'll tell you the timing when you book. Rush turnaround is available for an additional charge.</div></details><details><summary>Is there a minimum order?</summary><div class="a"><strong>No minimum.</strong> One instrument is fine. Mileage beyond 5 miles of Kuna is charged per mile, and bundling tools into one pickup keeps that cost low.</div></details><details><summary>What do I get with each calibration?</summary><div class="a">A <strong>calibration certificate</strong> for every instrument: what was tested, the method and limits, as-found and as-left results, the reference standards used, the calibration and due dates, and the signature of the technician. A calibration sticker goes on the tool. Digital copies are emailed to you and kept in a shared folder for audit-ready access.</div></details><details><summary>Are your calibrations traceable?</summary><div class="a">Yes. Our reference standards are calibrated by outside laboratories, and the chain of calibrations runs back to national standards such as NIST's, with the uncertainty documented at each step. That is what traceability means, and we write it out on the certificate rather than just stamping a phrase on it. <a href="accreditation-explained.html">Read more.</a></div></details><details><summary>Are you ISO/IEC 17025 accredited?</summary><div class="a">Not today, and we say so on every certificate. Accreditation is our goal. Until then every calibration follows a documented procedure with traceable standards, and we'll tell you plainly if your application calls for an accredited laboratory.</div></details><details><summary>What torque range do you cover?</summary><div class="a">All torque tools <strong>up to 600 ft-lb</strong> at standard rates. Tools over 600 ft-lb need a custom quote, so call us before booking.</div></details><details><summary>What areas do you serve?</summary><div class="a">The full Treasure Valley: Kuna, Meridian, Nampa, Caldwell, Boise, Eagle, Star and surrounding areas. Pickup and drop-off is <strong>free within 5 miles of Kuna</strong> and $1 per mile beyond that.</div></details><details><summary>Do you offer fleet, shop or lab programs?</summary><div class="a">Yes. Annual agreements with scheduled pickups and recall reminders. In the quote builder, torque tools earn a volume discount of 10% at 5 or more, 15% at 10 or more and 20% at 25 or more. Programs for other disciplines are priced to fit when we open, so contact us to talk it through.</div></details></div></div></section><section class="section alt"><div class="wrap"><div class="two"><div><div class="eyebrow">Consulting</div><h2 class="h2">Need a calibration program?<br><span style="color:var(--purple)">We build those too.</span></h2><p class="lead" style="margin-bottom:26px">Beyond instrument calibration, the background here includes building calibration programs from scratch: internal labs, inventory management, audit preparation and technician training. Navy veteran. Honor graduate of calibration school. USS Nimitz calibration lab. A decade managing accredited and non-accredited facilities across pharmaceutical, manufacturing and industrial environments.</p><a class="btn ghost" href="about.html#consulting">Learn about consulting &rarr;</a></div><div class="mini-grid"><div class="mini"><b>Program setup</b><span>Internal calibration labs built from the ground up: procedures, records, recall systems.</span></div><div class="mini"><b>Audit prep</b><span>ISO 9001, ISO/IEC 17025, FDA and cGMP audit preparation and documentation remediation.</span></div><div class="mini"><b>Inventory mgmt</b><span>Instrument tracking, recall scheduling and calibration status visibility.</span></div><div class="mini"><b>Training</b><span>Technician training on calibration principles, procedures, documentation and uncertainty.</span></div></div></div></div></section>
-</main>
-<footer><div class="wrap"><div class="f-grid"><div><a class="brand" href="home.html" aria-label="Gem State Calibration — home"><img src="logo-mark.svg" alt="" width="30" height="42"><span><span class="bn" style="display:block">GEM STATE</span><span class="bt" style="display:block">CALIBRATION</span></span></a><p class="about">Pick-up and return calibration for shops, fleets and labs across Idaho's Treasure Valley. Seven disciplines, documented results, one local lab.</p></div><div><h4>Disciplines</h4><ul><li><a href="pipette-calibration.html">Pipettes</a></li><li><a href="types-of-torque-wrenches.html">Torque</a></li><li><a href="pressure-gauge-calibration.html">Pressure</a></li><li><a href="hand-tool-calibration.html">Dimensional</a></li><li><a href="force-gauge-calibration.html">Force</a></li><li><a href="mass-and-balance-calibration.html">Mass</a></li><li><a href="electrical-multimeter-calibration.html">Electrical</a></li></ul></div><div><h4>Company</h4><ul><li><a href="home.html#how">How it works</a></li><li><a href="home.html#quote">Build a quote</a></li><li><a href="articles.html">Articles</a></li><li><a href="accreditation-explained.html">Traceability &amp; accreditation</a></li><li><a href="about.html">About</a></li><li><a href="home.html#faq">FAQ</a></li></ul></div><div><h4>Contact</h4><ul><li><a href="mailto:kuna@kunatorquetool.com">kuna@kunatorquetool.com</a></li><li>Kuna, Idaho 83634</li><li>Mon – Fri · 7am – 5pm</li><li>Phone number at launch</li></ul></div></div><div class="f-bottom"><span>© 2026 Gem State Calibration — All rights reserved</span><span>Traceable calibration · Kuna, Idaho</span></div></div></footer>
-<div id="wip-bar" role="status"><b>&#9679; Work in progress</b> &mdash; Gem State Calibration is not open yet. <a href="index.html#notify">Get notified at launch &rarr;</a><button id="wip-x" type="button" aria-label="Dismiss" onclick="document.getElementById('wip-bar').style.display='none';document.body.style.paddingBottom='0';">&#10005;</button></div>
-
+<style>body{padding-bottom:46px;}#wip-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#161310;border-top:1px solid #C1440E;color:#B8B0A4;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;line-height:1.6;padding:12px 46px 12px 16px;text-align:center;}#wip-bar a{color:#E8940A;text-decoration:none;border-bottom:1px solid rgba(232,148,10,.5);white-space:nowrap;}#wip-bar b{color:#E8940A;font-weight:500;}#wip-x{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#6B6358;font-size:15px;cursor:pointer;padding:6px;}#wip-x:hover{color:#F2EDE4;}</style>
+<div id="wip-bar"><b>&#9679; Work in progress</b> &mdash; Kuna Torque &amp; Tool is not open yet. <a href="index.html#notify">Get notified at launch &rarr;</a><button id="wip-x" type="button" aria-label="Dismiss" onclick="document.getElementById('wip-bar').style.display='none';document.body.style.paddingBottom='0';">&#10005;</button></div>
 </body>
 </html>
