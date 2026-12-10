@@ -3,224 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Why torque wrench calibration matters — what happens when tools go out of spec, how often to calibrate, and what it costs to ignore it.">
-<meta name="keywords" content="torque wrench calibration, why calibrate torque wrench, torque wrench accuracy, ASME B107.300, NIST traceable calibration">
-<meta property="og:title" content="Why Torque Wrench Calibration Matters — Kuna Torque & Tool">
-<meta property="og:url" content="https://kunatorquetool.com/why-calibrate">
-<link rel="canonical" href="https://kunatorquetool.com/why-calibrate.html">
-<title>Why Torque Wrench Calibration Matters — Kuna Torque & Tool</title>
+<title>Why Calibration Matters, for Every Instrument You Own | Gem State Calibration</title>
+<meta name="description" content="Pipettes, torque wrenches, gauges, scales, calipers and meters all drift. Here is what that costs, why it is invisible, and why documentation matters as much as accuracy.">
 <meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#4A2A86">
+<meta property="og:title" content="Why Calibration Matters, for Every Instrument You Own | Gem State Calibration">
+<meta property="og:description" content="Pipettes, torque wrenches, gauges, scales, calipers and meters all drift. Here is what that costs, why it is invisible, and why documentation matters as much as accuracy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kunatorquetool.com/why-calibrate.html">
+<meta property="og:site_name" content="Gem State Calibration">
+<link rel="canonical" href="https://kunatorquetool.com/why-calibrate.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>/* PRE-LAUNCH GATE: send first-time visitors to the Coming Soon page. Delete this script and the robots meta above at launch. */
-(function(){try{var ok=sessionStorage.getItem('ktt_seen')==='1';var ref=document.referrer||'';var same=ref.indexOf(location.host)>-1&&ref.indexOf('//')>-1;if(!ok&&!same){location.replace('index.html');}else{sessionStorage.setItem('ktt_seen','1');}}catch(e){}})();</script>
-
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#0E0C0A;--dark:#161310;--mid:#231F1B;--border:#2E2926;--orange:#C1440E;--gold:#E8940A;--paper:#F2EDE4;--muted:#6B6358;--light:#B8B0A4;}
-*{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;}
-body{background:var(--ink);color:var(--paper);font-family:'Barlow',sans-serif;overflow-x:hidden;}
-::-webkit-scrollbar{width:3px;}
-::-webkit-scrollbar-track{background:var(--ink);}
-::-webkit-scrollbar-thumb{background:var(--orange);}
-
-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:64px;background:rgba(14,12,10,0.95);border-bottom:1px solid var(--border);backdrop-filter:blur(12px);}
-.nav-logo{display:flex;align-items:center;gap:14px;text-decoration:none;}
-.nav-mark{width:36px;height:36px;border:1.5px solid rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.nav-name{font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:3px;color:var(--paper);line-height:1;}
-.nav-name span{color:var(--gold);}
-.nav-tagline{font-family:'IBM Plex Mono',monospace;font-size:7px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin-top:2px;}
-.nav-links{display:flex;align-items:center;gap:32px;list-style:none;}
-.nav-links a{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s;}
-.nav-links a:hover{color:var(--paper);}
-.nav-cta{background:var(--orange) !important;color:#fff !important;padding:8px 18px;font-size:8px !important;}
-
-/* ARTICLE HEADER */
-.article-header{padding:120px 48px 72px;border-bottom:1px solid var(--border);position:relative;overflow:hidden;max-width:900px;}
-.ah-back{font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:8px;margin-bottom:32px;transition:color .2s;}
-.ah-back:hover{color:var(--paper);}
-.ah-cat{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:5px;color:var(--orange);text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:14px;}
-.ah-cat::before{content:'//';color:var(--muted);}
-.ah-h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(48px,7vw,96px);line-height:.9;letter-spacing:2px;color:var(--paper);margin-bottom:28px;}
-.ah-meta{display:flex;gap:32px;align-items:center;}
-.ah-date{font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);}
-.ah-author{font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:3px;color:var(--muted);}
-.ah-divider{width:60px;height:2px;background:var(--orange);margin-top:28px;}
-
-/* ARTICLE BODY */
-.article-body{max-width:720px;padding:72px 48px 100px;}
-
-.article-body p{font-family:'Barlow',sans-serif;font-size:17px;line-height:1.75;color:#A8A098;margin-bottom:24px;}
-.article-body p strong{color:var(--light);font-weight:600;}
-
-.article-body h2{font-family:'Bebas Neue',sans-serif;font-size:38px;letter-spacing:2px;color:var(--paper);margin:52px 0 20px;line-height:1;}
-.article-body h3{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:1px;color:var(--light);margin:36px 0 14px;text-transform:uppercase;}
-
-/* callout box */
-.callout{background:var(--mid);border-left:3px solid var(--orange);padding:24px 28px;margin:36px 0;}
-.callout p{font-family:'Barlow Condensed',sans-serif;font-size:17px;color:var(--light);line-height:1.6;margin:0;}
-.callout p strong{color:var(--paper);}
-
-/* stat callout */
-.stat-pull{padding:32px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin:40px 0;display:flex;gap:40px;align-items:center;}
-.sp-num{font-family:'Bebas Neue',sans-serif;font-size:72px;color:var(--orange);line-height:1;flex-shrink:0;}
-.sp-text{font-family:'Barlow Condensed',sans-serif;font-size:18px;color:var(--muted);line-height:1.5;}
-.sp-text strong{color:var(--light);}
-
-.article-body ul{list-style:none;margin:20px 0 28px;}
-.article-body ul li{font-family:'Barlow',sans-serif;font-size:17px;line-height:1.7;color:#A8A098;padding:8px 0 8px 20px;border-bottom:1px solid var(--border);position:relative;}
-.article-body ul li::before{content:'→';position:absolute;left:0;color:var(--orange);}
-.article-body ul li strong{color:var(--light);}
-
-/* CTA at end */
-.article-cta{background:var(--orange);padding:48px;margin-top:64px;}
-.article-cta h3{font-family:'Bebas Neue',sans-serif;font-size:42px;color:#fff;letter-spacing:2px;margin-bottom:12px;}
-.article-cta p{font-family:'Barlow Condensed',sans-serif;font-size:16px;color:rgba(255,255,255,0.7);margin-bottom:24px;line-height:1.5;}
-.article-cta a{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;background:rgba(0,0,0,0.2);color:#fff;padding:14px 28px;text-decoration:none;display:inline-block;transition:background .2s;}
-.article-cta a:hover{background:rgba(0,0,0,0.4);}
-
-footer{background:var(--dark);border-top:1px solid var(--border);padding:40px 48px 24px;}
-.footer-bottom{display:flex;justify-content:space-between;align-items:center;}
-.footer-bottom p{font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:2px;color:var(--muted);}
-.footer-back a{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--muted);text-decoration:none;transition:color .2s;}
-.footer-back a:hover{color:var(--paper);}
-
-@media(max-width:960px){
-  nav{padding:0 24px;}
-  .nav-links{display:none;}
-  .article-header,.article-body{padding-left:24px;padding-right:24px;}
-  .article-header{padding-top:100px;}
-  .stat-pull{flex-direction:column;gap:16px;}
-  footer{padding:32px 24px 20px;}
-}
-</style>
+(function(){try{var ok=sessionStorage.getItem('gsc_seen')==='1';var ref=document.referrer||'';var same=ref.indexOf(location.host)>-1&&ref.indexOf('//')>-1;if(!ok&&!same){location.replace('index.html');}else{sessionStorage.setItem('gsc_seen','1');}}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="home.html" aria-label="Gem State Calibration — home"><img src="logo-mark.svg" alt="" width="30" height="42"><span><span class="bn" style="display:block">GEM STATE</span><span class="bt" style="display:block">CALIBRATION</span></span></a><nav aria-label="Main"><ul><li><a href="home.html#services">Services</a></li><li><a href="home.html#how">How It Works</a></li><li><a href="articles.html" class="active" aria-current="page">Articles</a></li><li><a href="about.html">About</a></li><li><a href="home.html#quote" class="cta">Get a Quote</a></li></ul></nav></div></header>
+<main id="main">
+<div class="a-head"><div class="wrap"><a class="back" href="articles.html">&larr; All articles</a><div><span class="cat">Fundamentals</span></div><h1>Why Calibration<br>Matters</h1><p class="deck">A drifting instrument doesn't look different and doesn't feel different. It quietly gives you the wrong answer, and nobody finds out until something goes wrong.</p><div class="a-meta"><span>December 2026</span><span>6 min read</span><span>Gem State Calibration</span></div></div></div><article class="prose"><p>A miscalibrated pipette delivers the same satisfying plunger stroke as a good one. A drifting torque wrench clicks exactly like a calibrated one. A pressure gauge's needle sits just as calmly at the wrong number. <strong>That's the problem.</strong> Instruments don't announce when they stop being right.</p><p>They drift through normal use, impacts, contamination, wear, temperature swings and time. Without a comparison against a known standard, you have no way of knowing how far, and everything you decided using that instrument rests on an assumption.</p><div class="callout "><span class="t">The core issue</span><p>Every measuring instrument has an error. Calibration finds out how big it is and whether it is still small enough for your purpose. It turns "we think it's fine" into a documented result.</p></div><h2>What an out-of-tolerance instrument really costs</h2><p>The cost depends on what the instrument decides. In a low-stakes job a few percent might not matter. In the places where measurement actually drives outcomes, the same error looks like this:</p><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Instrument</th><th>How it drifts or fails</th><th>What the error costs</th></tr></thead><tbody><tr><td>Pipette</td><td>Worn seals, contamination, a dropped unit, tip-fit problems</td><td>Wrong volumes in every assay, failed batches, results that can't be reproduced</td></tr><tr><td>Torque wrench</td><td>Spring fatigue, drops, being stored under tension</td><td>Loose fasteners that fail in service, or stretched and cracked ones</td></tr><tr><td>Pressure gauge</td><td>Pointer slip, overpressure, pulsation wear</td><td>Wrong readings on systems that can be unsafe or expensive to run blind</td></tr><tr><td>Force gauge</td><td>Overload, off-axis loading, damaged sensor</td><td>Parts accepted or rejected on the wrong force</td></tr><tr><td>Balance or scale</td><td>Level, drift, damaged load cell, contamination</td><td>Wrong formulations, wrong shipping weights, wrong charges</td></tr><tr><td>Caliper or micrometer</td><td>Bent jaws, worn faces, debris, dead battery</td><td>Parts that don't fit, scrap, escapes to the customer</td></tr><tr><td>Multimeter</td><td>Input damage after an overload, blown fuse, drift</td><td>Wrong diagnosis and, worse, false confidence about a circuit</td></tr></tbody></table></div><h2>Why it's invisible</h2><p>Most measurement error is quiet. The instrument works, the display updates, the click clicks. People adapt to a tool that reads slightly off without realizing they have. The only reliable way to catch it is to compare the instrument against a standard that is much better than it is, and to do that on a schedule.</p><div class="stat-pull"><div class="sn">4:1</div><div class="st">A common rule of thumb is that the reference you calibrate against should be at least four times better than the instrument being tested. A reference no better than the tool tells you very little.</div></div><h2>The documentation problem</h2><p>Even if your instruments happen to be in tolerance, <strong>if you can't document it, it doesn't exist</strong>, at least not to an auditor, a customer, an insurer or a lawyer. A calibration certificate is the record: this instrument, tested against these standards, by this method, on this date, produced these results.</p><p>It is the difference between saying "our tools are calibrated" and being able to show it. It also gives you the as-found result, which tells you whether the product or work done since the last calibration can still be trusted.</p><h2>Traceability is what gives a certificate meaning</h2><p>NIST defines metrological traceability as the property of a measurement result that can be related to a reference through a documented, unbroken chain of calibrations, each contributing to the measurement uncertainty. In practice that means the standards used on your instrument were themselves calibrated, and so on, back to national or international standards. We cover what that does and doesn't mean in <a href="accreditation-explained.html">our article on traceability and accreditation</a>.</p><h2>When to calibrate</h2><p>On a regular interval that fits how the instrument is used, and right away after any event that could have changed it:</p><ul><li>It was <strong>dropped</strong>, knocked or overloaded</li><li>It was <strong>repaired</strong> or opened up</li><li>It was exposed to <strong>chemicals, heat, moisture</strong> or contamination</li><li>The results <strong>look wrong</strong> or have shifted</li><li>It is <strong>new</strong> and you want a baseline before first use</li><li>An <strong>audit</strong> or customer needs current documentation</li></ul><p>Intervals depend on the instrument and how hard it works. <a href="calibration-intervals.html">Our guide to calibration intervals</a> walks through how to set them.</p><h2>The cost of not calibrating</h2><p>Calibration usually costs a small fraction of what the instrument protects: a batch of reagent, a head gasket job, a customer's trust, an audit finding. More importantly, it gives you a documented defense when something goes wrong and your instruments weren't the cause.</p><div class="article-cta"><h3>Ready to get your instruments calibrated?</h3><p>We pick up, calibrate and drop back off. A documented certificate for every instrument.</p><a class="btn light" href="home.html#quote">Build a Quote &rarr;</a></div></article><section class="related"><h2>Keep reading</h2><div class="art-grid"><a class="art" href="calibration-intervals.html"><span class="cat">Fundamentals</span><h3>How Often Should You Calibrate? Setting Intervals That Make Sense</h3><p>Typical starting intervals for pipettes, torque, pressure, force, mass, dimensional and electrical instruments, and how to let your own results tell you when to stretch or shorten them.</p><div class="meta"><span>December 2026</span><b>Read &rarr;</b></div></a><a class="art" href="reading-a-calibration-certificate.html"><span class="cat">Fundamentals</span><h3>How to Read a Calibration Certificate (and Spot a Weak One)</h3><p>What a good certificate contains, what each section tells you, why as-found data matters, and the red flags that mean a certificate is little more than a sticker.</p><div class="meta"><span>December 2026</span><b>Read &rarr;</b></div></a><a class="art" href="accreditation-explained.html"><span class="cat">Straight Talk</span><h3>Traceability and Accreditation: Where We Stand and What It Means for You</h3><p>What ISO/IEC 17025 accreditation verifies and doesn't, why "NIST traceable" is a claim and not a certificate, when you genuinely need an accredited lab, and our plan.</p><div class="meta"><span>December 2026</span><b>Read &rarr;</b></div></a></div></section>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><a class="brand" href="home.html" aria-label="Gem State Calibration — home"><img src="logo-mark.svg" alt="" width="30" height="42"><span><span class="bn" style="display:block">GEM STATE</span><span class="bt" style="display:block">CALIBRATION</span></span></a><p class="about">Pick-up and return calibration for shops, fleets and labs across Idaho's Treasure Valley. Seven disciplines, documented results, one local lab.</p></div><div><h4>Disciplines</h4><ul><li><a href="pipette-calibration.html">Pipettes</a></li><li><a href="types-of-torque-wrenches.html">Torque</a></li><li><a href="pressure-gauge-calibration.html">Pressure</a></li><li><a href="hand-tool-calibration.html">Dimensional</a></li><li><a href="force-gauge-calibration.html">Force</a></li><li><a href="mass-and-balance-calibration.html">Mass</a></li><li><a href="electrical-multimeter-calibration.html">Electrical</a></li></ul></div><div><h4>Company</h4><ul><li><a href="home.html#how">How it works</a></li><li><a href="home.html#quote">Build a quote</a></li><li><a href="articles.html">Articles</a></li><li><a href="accreditation-explained.html">Traceability &amp; accreditation</a></li><li><a href="about.html">About</a></li><li><a href="home.html#faq">FAQ</a></li></ul></div><div><h4>Contact</h4><ul><li><a href="mailto:kuna@kunatorquetool.com">kuna@kunatorquetool.com</a></li><li>Kuna, Idaho 83634</li><li>Mon – Fri · 7am – 5pm</li><li>Phone number at launch</li></ul></div></div><div class="f-bottom"><span>© 2026 Gem State Calibration — All rights reserved</span><span>Traceable calibration · Kuna, Idaho</span></div></div></footer>
+<div id="wip-bar" role="status"><b>&#9679; Work in progress</b> &mdash; Gem State Calibration is not open yet. <a href="index.html#notify">Get notified at launch &rarr;</a><button id="wip-x" type="button" aria-label="Dismiss" onclick="document.getElementById('wip-bar').style.display='none';document.body.style.paddingBottom='0';">&#10005;</button></div>
 
-<nav>
-  <a class="nav-logo" href="home.html">
-    <div class="nav-mark">
-      <svg width="22" height="22" viewBox="0 0 100 100" fill="none">
-        <circle cx="50" cy="50" r="46" stroke="rgba(242,237,228,0.3)" stroke-width="3"/>
-        <line x1="50" y1="54" x2="50" y2="16" stroke="#E8940A" stroke-width="4" stroke-linecap="round"/>
-        <polygon points="50,5 45,17 55,17" fill="#E8940A"/>
-        <circle cx="50" cy="54" r="5" stroke="#E8940A" stroke-width="2.5" fill="none"/>
-        <line x1="4" y1="50" x2="16" y2="50" stroke="rgba(242,237,228,0.3)" stroke-width="3" stroke-linecap="square"/>
-        <line x1="50" y1="4" x2="50" y2="16" stroke="rgba(242,237,228,0.3)" stroke-width="3" stroke-linecap="square"/>
-        <line x1="96" y1="50" x2="84" y2="50" stroke="rgba(242,237,228,0.3)" stroke-width="3" stroke-linecap="square"/>
-      </svg>
-    </div>
-    <div>
-      <div class="nav-name">KUNA <span>TORQUE</span> & TOOL</div>
-      <div class="nav-tagline">Pick Up · Calibrate Overnight · Drop Off</div>
-    </div>
-  </a>
-  <ul class="nav-links">
-    <li><a href="home.html#how">How It Works</a></li>
-    <li><a href="home.html#services">Services</a></li>
-    <li><a href="articles.html">Articles</a></li>
-    <li><a href="home.html#faq">FAQ</a></li>
-    <li><a href="home.html#quote" class="nav-cta">Get a Quote</a></li>
-  </ul>
-</nav>
-
-<div class="article-header">
-  <a class="ah-back" href="articles.html">← All Articles</a>
-  <div class="ah-cat">Why It Matters</div>
-  <h1 class="ah-h1">Why Torque Wrench<br>Calibration Matters</h1>
-  <div class="ah-meta">
-    <span class="ah-date">May 2026</span>
-    <span class="ah-author">Kuna Torque & Tool</span>
-  </div>
-  <div class="ah-divider"></div>
-</div>
-
-<div class="article-body">
-
-  <p>A miscalibrated torque wrench doesn't look different. It doesn't feel different. When it clicks, it sounds exactly the same as a calibrated one. That's the problem.</p>
-
-  <p>It's quietly delivering the wrong torque — and in most applications, nobody finds out until something goes wrong.</p>
-
-  <div class="callout">
-    <p><strong>The core issue:</strong> Torque wrenches drift out of specification over time through normal use — impacts, drops, storage under tension, and simple mechanical wear. Without calibration, you have no way to know how far they've drifted.</p>
-  </div>
-
-  <h2>What Happens When a Wrench Is Out of Spec</h2>
-
-  <p>The consequences depend entirely on what you're torquing. In a low-stakes application — assembling furniture, general maintenance — a 10% error might not matter. But in the environments where torque wrenches are actually critical, that same error can mean:</p>
-
-  <ul>
-    <li><strong>Under-torqued fasteners</strong> that loosen under vibration, leading to component failure</li>
-    <li><strong>Over-torqued fasteners</strong> that stretch, crack, or strip — damaging the part or creating a hidden failure point</li>
-    <li><strong>Warranty voids</strong> if a manufacturer specifies calibrated tools and you can't document it</li>
-    <li><strong>Liability exposure</strong> when something fails and there's no calibration record to show your tools were in spec</li>
-    <li><strong>Failed audits</strong> — ISO, OEM, or fleet compliance programs that require documented calibration</li>
-  </ul>
-
-  <div class="stat-pull">
-    <div class="sp-num">±4%</div>
-    <div class="sp-text">The maximum permissible error for click-type torque wrenches under <strong>ASME B107.300</strong> — the US standard governing torque instrument calibration. A new wrench out of the box can drift outside this tolerance faster than most people assume.</div>
-  </div>
-
-  <h2>How Fast Do Wrenches Drift?</h2>
-
-  <p>There's no universal answer — it depends on the type of wrench, how often it's used, and how it's handled. But some patterns are well established:</p>
-
-  <ul>
-    <li><strong>Click-type wrenches</strong> are the most common and most likely to drift. The internal mechanism is sensitive to drops, impacts, and storage under load.</li>
-    <li><strong>Storing a click wrench at tension</strong> — leaving it set above the minimum — fatigues the spring and accelerates drift.</li>
-    <li><strong>Electronic wrenches</strong> hold calibration better but are more expensive to replace when they fail and require verification of the sensor chain.</li>
-    <li><strong>Dial and beam types</strong> are generally more stable but still require periodic verification.</li>
-  </ul>
-
-  <p>Most quality systems and OEM programs require calibration on an <strong>annual basis at minimum</strong>, with more frequent calibration for high-cycle or safety-critical applications. Some fleet operations calibrate every six months.</p>
-
-  <h2>The Documentation Problem</h2>
-
-  <p>Even if your tools happen to be in spec, if you can't document it, it doesn't exist — at least not in the eyes of an auditor, an OEM warranty claim, or a liability investigation.</p>
-
-  <p>A calibration certificate creates a traceable record: this tool, tested against these standards, on this date, produced these results. It's the difference between "our tools are calibrated" and being able to prove it.</p>
-
-  <div class="callout">
-    <p><strong>NIST traceability</strong> means your calibration was performed using reference standards whose accuracy can be traced back to the National Institute of Standards and Technology — the US national measurement authority. This is what makes a calibration certificate meaningful in an audit or legal context.</p>
-  </div>
-
-  <h2>How Often Should You Calibrate?</h2>
-
-  <p>The short answer: at least once a year, and immediately after any of these events:</p>
-
-  <ul>
-    <li><strong>The wrench was dropped</strong> or subjected to an impact</li>
-    <li><strong>It was used outside its rated range</strong></li>
-    <li><strong>It's been sitting unused</strong> for an extended period at a set torque value</li>
-    <li><strong>Results seem off</strong> — fasteners feel different, parts are failing, something doesn't feel right</li>
-    <li><strong>An audit is coming</strong> and you need current documentation</li>
-  </ul>
-
-  <p>For fleet operations with high tool utilization, six-month intervals are common. For tools used occasionally in controlled shop environments, annual calibration is typically sufficient.</p>
-
-  <h2>The Cost of Not Calibrating</h2>
-
-  <p>Calibration at $30–75 per wrench sounds like an expense. Compared to what? A warranty claim on a $40,000 engine. A failed DOT inspection. A joint failure on a critical assembly. A liability suit because a fastener gave out.</p>
-
-  <p>The cost of calibration is almost always smaller than the cost of the problems it prevents. And more importantly — it gives you a documented defense when something does go wrong and it wasn't your tools.</p>
-
-  <div class="article-cta">
-    <h3>Ready to Get Your Tools Calibrated?</h3>
-    <p>We pick up, calibrate overnight, and drop back off the next day. Certificates issued for every tool.</p>
-    <a href="home.html#quote">Build a Quote →</a>
-  </div>
-
-</div>
-
-<footer>
-  <div class="footer-bottom">
-    <p>© 2026 Kuna Torque & Tool</p>
-    <div class="footer-back"><a href="articles.html">← All Articles</a></div>
-    <p>NIST Traceable · ASME B107.300</p>
-  </div>
-</footer>
-
-<style>body{padding-bottom:46px;}#wip-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#161310;border-top:1px solid #C1440E;color:#B8B0A4;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;line-height:1.6;padding:12px 46px 12px 16px;text-align:center;}#wip-bar a{color:#E8940A;text-decoration:none;border-bottom:1px solid rgba(232,148,10,.5);white-space:nowrap;}#wip-bar b{color:#E8940A;font-weight:500;}#wip-x{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#6B6358;font-size:15px;cursor:pointer;padding:6px;}#wip-x:hover{color:#F2EDE4;}</style>
-<div id="wip-bar"><b>&#9679; Work in progress</b> &mdash; Kuna Torque &amp; Tool is not open yet. <a href="index.html#notify">Get notified at launch &rarr;</a><button id="wip-x" type="button" aria-label="Dismiss" onclick="document.getElementById('wip-bar').style.display='none';document.body.style.paddingBottom='0';">&#10005;</button></div>
 </body>
 </html>
